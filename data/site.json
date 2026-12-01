@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-01",
  "recent_days": 90,
  "top_alltime": [
   "man-s-search-for-meaning-viktor-frankl",
@@ -20,14 +20,14 @@
   "the-book-of-enoch-enoch",
   "alice-in-wonderland-lewis-carroll",
   "cobalt-red-siddharth-kara",
+  "die-with-zero-bill-perkins",
   "one-flew-over-the-cuckoo-s-nest-ken-kesey",
   "the-alchemist-paulo-coelho",
+  "the-secret-rhonda-byrne",
   "the-war-of-art-stephen-pressfield",
   "the-wisdom-of-insecurity-alan-watts",
   "way-of-the-warrior-kid-jocko-willink",
-  "12-rules-for-life-jordan-peterson",
-  "a-little-life-hanya-yanagihara",
-  "a-swim-in-a-pond-in-the-rain-george-saunders"
+  "12-rules-for-life-jordan-peterson"
  ],
  "podcasters": {
   "chris-williamson": {
@@ -88,20 +88,20 @@
     "the-almanack-of-naval-ravikant-eric-jorgenson",
     "the-master-and-his-emissary-iain-mcgilchrist",
     "man-s-search-for-meaning-viktor-frankl",
+    "quantum-non-locality-and-relativity-tim-maudlin",
     "a-brief-history-of-time-stephen-hawking",
     "autobiographical-notes-albert-einstein",
     "consciousness-explained-daniel-dennett",
     "critique-of-pure-reason-immanuel-kant",
     "either-or-soren-kierkegaard",
     "geons-black-holes-and-quantum-foam-john-archibald-wheeler",
-    "gravitation-and-cosmology-steven-weinberg",
-    "handbook-of-physics-wolfgang-pauli"
+    "gravitation-and-cosmology-steven-weinberg"
    ]
   }
  },
  "counts": {
-  "books": 594,
-  "episodes": 246,
-  "mentions": 821
+  "books": 598,
+  "episodes": 250,
+  "mentions": 830
  }
 }
