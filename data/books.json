@@ -7693,12 +7693,25 @@
   "open_library_url": "https://openlibrary.org/works/OL14981609W",
   "amazon_url": "https://www.amazon.com/dp/0545044251?tag=podcaststoboo-20",
   "description": "The Harry Potter books throw you into an amazing fantasy world of witches and wizards, spells, magical creatures, He-Who-Must-Not-Be-Named, and a school of witchcraft and wizardry called Hogwarts. In this school Harry Potter takes many magical classes, plays Quidditch (the sport where you are on a broomstick scoring goals through hoops, and trying to find the magical snitch.), and defeats Voldemort. When Voldemort comes back at him again and again, Harry realizes that Voldemort is invincible, and there is only one way to kill him. With his lessons with Professor Dumbledore, he discovers Voldemort's past, who he was before he killed all those people, why he killed all those people (including Harry Potter's parents), and how he is still alive, but is almost a creature, with snake eyes, and slits for nostrils. This best-selling series is astonishing and breathtaking and will change your life forever, just by reading it.",
-  "mention_count": 2,
+  "mention_count": 3,
   "podcasters": [
-   "chris-williamson"
+   "chris-williamson",
+   "joe-rogan"
   ],
-  "latest_mention": "2026-09-12",
+  "latest_mention": "2026-12-01",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-01",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2589 - Bobby Lee",
+    "guest": "Bobby Lee",
+    "date": "2026-12-01",
+    "post_path": "joe-rogan/2589-bobby-lee",
+    "t": null,
+    "t_label": "",
+    "quote": ""
+   },
    {
     "episode_id": "ep_chris-williamson_2026-09-12",
     "podcaster": "chris-williamson",
