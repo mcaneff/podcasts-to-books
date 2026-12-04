@@ -5599,12 +5599,24 @@
   "open_library_url": "https://openlibrary.org/works/OL17829905W",
   "amazon_url": "https://www.amazon.com/dp/0062190377?tag=podcaststoboo-20",
   "description": "\"What would happen if the world were ending? A catastrophic event renders the earth a ticking time bomb. In a feverish race against the inevitable, nations around the globe band together to devise an ambitious plan to ensure the survival of humanity far beyond our atmosphere, in outer space. But the complexities and unpredictability of human nature coupled with unforeseen challenges and dangers threaten the intrepid pioneers, until only a handful of survivors remain . . . Five thousand years later, their progeny--seven distinct races now three billion strong--embark on yet another audacious journey into the unknown . . . to an alien world utterly transformed by cataclysm and time: Earth\" --",
-  "mention_count": 4,
+  "mention_count": 5,
   "podcasters": [
    "chris-williamson"
   ],
-  "latest_mention": "2026-07-02",
+  "latest_mention": "2026-12-03",
   "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": 2065.12,
+    "t_label": "34:25",
+    "quote": "Wow. There's a book by Neil Stevenson called Seveneves. Yeah, no, no."
+   },
    {
     "episode_id": "ep_chris-williamson_2026-07-02",
     "podcaster": "chris-williamson",
@@ -23760,6 +23772,461 @@
     "t": 281.2,
     "t_label": "4:41",
     "quote": "One of my favorite books is, Love Yourself Like Your Life depends on it by Camille Ravicant."
+   }
+  ]
+ },
+ "hatchet-gary-paulsen": {
+  "slug": "hatchet-gary-paulsen",
+  "title": "Hatchet",
+  "author": "Gary Paulsen",
+  "is_essay": false,
+  "full_entry": "Hatchet by Gary Paulsen",
+  "year": 1986,
+  "cover_id": 11240448,
+  "cover_url": "https://covers.openlibrary.org/b/id/11240448-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/11240448-L.jpg",
+  "isbn10": "0439192862",
+  "isbn13": "9780439192866",
+  "open_library_url": "https://openlibrary.org/works/OL8125760W",
+  "amazon_url": "https://www.amazon.com/dp/0439192862?tag=podcaststoboo-20",
+  "description": "Brian Robison, a teenage boy struggling through his parents divorce, is flying up north to stay with his dad for the summer. However, his plane crashes and he is forced to survive the Canadian wilderness. Now living in a world completely opposite of his own, he is now able to discover himself in this forsaken and misunderstood beautiful world.\r\n\r\nThe story is continued in \"The River\" \"Brian's Winter\" \"Brian's Return\" and \"The Hunt\"",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 2452.0,
+    "t_label": "40:52",
+    "quote": "And on the other, on the flip side, women are very reluctant to see men as victims of discrimination because there was a really great article about a month ago in slate about- Do you know the book Hatchet by Gary Poulson? No."
+   }
+  ]
+ },
+ "jane-eyre-charlotte-bronte": {
+  "slug": "jane-eyre-charlotte-bronte",
+  "title": "Jane Eyre",
+  "author": "Charlotte Brontë",
+  "is_essay": false,
+  "full_entry": "Jane Eyre by Charlotte Brontë",
+  "year": 1847,
+  "cover_id": 8235363,
+  "cover_url": "https://covers.openlibrary.org/b/id/8235363-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/8235363-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL1095427W",
+  "amazon_url": "https://www.amazon.com/s?k=Jane+Eyre+by+Charlotte+Brontë&tag=podcaststoboo-20",
+  "description": "The novel is set somewhere in the north of England. Jane's childhood at Gateshead Hall, where she is emotionally and physically abused by her aunt and cousins; her education at Lowood School, where she acquires friends and role models but also suffers privations and oppression; her time as the governess of Thornfield Hall, where she falls in love with her Byronic employer, Edward Rochester; her time with the Rivers family, during which her earnest but cold clergyman cousin, St John Rivers, proposes to her. Will she or will she not marry him?",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 2620.0,
+    "t_label": "43:40",
+    "quote": "it has to be about the most stereotypical boy stuff imaginable, she said. I've realized that many teen boys probably feel this way when they're assigned Jane Eyre. But the thing is, Jane Eyre is a masterpiece."
+   }
+  ]
+ },
+ "lady-justice-dahlia-lithwick": {
+  "slug": "lady-justice-dahlia-lithwick",
+  "title": "Lady Justice",
+  "author": "Dahlia Lithwick",
+  "is_essay": false,
+  "full_entry": "Lady Justice by Dahlia Lithwick",
+  "year": 2022,
+  "cover_id": 12522089,
+  "cover_url": "https://covers.openlibrary.org/b/id/12522089-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/12522089-L.jpg",
+  "isbn10": "0525561390",
+  "isbn13": "9780525561392",
+  "open_library_url": "https://openlibrary.org/works/OL27019812W",
+  "amazon_url": "https://www.amazon.com/dp/0525561390?tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 9155.18,
+    "t_label": "2:32:35",
+    "quote": "But I mean, Dahlia Lithwick, the legal reporter, I think, it's late. I wrote a whole book called Lady Justice, celebrating the developments that fill me with such fear."
+   }
+  ]
+ },
+ "liars-poker-michael-lewis": {
+  "slug": "liars-poker-michael-lewis",
+  "title": "Liars Poker",
+  "author": "Michael Lewis",
+  "is_essay": false,
+  "full_entry": "Liars Poker by Michael Lewis",
+  "year": 1989,
+  "cover_id": 204556,
+  "cover_url": "https://covers.openlibrary.org/b/id/204556-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/204556-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL7944812W",
+  "amazon_url": "https://www.amazon.com/s?k=Liars+Poker+by+Michael+Lewis&tag=podcaststoboo-20",
+  "description": "Liar's Poker is a non-fiction, semi-autobiographical book by Michael Lewis describing the author's experiences as a bond salesman on Wall Street during the late 1980s. First published in 1989, it is considered one of the books that defined Wall Street during the 1980s.\r\n\r\nThis bestselling and hilarious book blew the doors off Wall Street's boardrooms and introduced the world to the writing of Michael Lewis. In this shrewd and wickedly funny book, Michael Lewis describes an astonishing era and his own rake's progress through a powerful investment bank. From an unlikely beginning (art history at Princeton?) he rose in two short years from Salomon Brothers trainee to Geek (the lowest form of life on the trading floor) to Big Swinging Dick, the most dangerous beast in the jungle, a bond salesman who could turn over millions of dollars' worth of doubtful bonds with just one call. With the eye and ear of a born storyteller, Michael Lewis shows us how things really worked on Wall Street. In the Salomon training program a roomful of aspirants is stunned speechless by the vitriolic profanity of the Human Piranha; out on the trading floor, bond traders throw telephones at the heads of underlings and Salomon chairman Gutfreund challenges his chief trader to a hand of liar's poker for one million dollars; around the world in London, Tokyo, and New York, bright young men like Michael Lewis, connected by telephones and computer terminals, swap gross jokes and find retail buyers for the…",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 3039.0,
+    "t_label": "50:39",
+    "quote": "And he was sort of a relic of the wasp era of publishing. But the part of his obituary that stood out to me is he was the only publisher to bid on Michael Lewis's Liars Poker, the great finance classic, you know, Michael Lewis, the great nonfiction writer, his debut Liars Poker about his time on Wall Street."
+   }
+  ]
+ },
+ "master-and-commander-patrick-o-brian": {
+  "slug": "master-and-commander-patrick-o-brian",
+  "title": "Master and Commander",
+  "author": "Patrick O'Brian",
+  "is_essay": false,
+  "full_entry": "Master and Commander by Patrick O'Brian",
+  "year": 1969,
+  "cover_id": 13255048,
+  "cover_url": "https://covers.openlibrary.org/b/id/13255048-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/13255048-L.jpg",
+  "isbn10": "0007255837",
+  "isbn13": "9780007255832",
+  "open_library_url": "https://openlibrary.org/works/OL8702048W",
+  "amazon_url": "https://www.amazon.com/dp/0007255837?tag=podcaststoboo-20",
+  "description": "This is book 1 in the Aubrey/Maturin series. Here is the maiden voyage of O'Brian's acclaimed Aubrey-Maturin series, which follows the unique friendship between Captain Aubrey, R.N., and Stephen Maturin, ship's surgeon and intelligence agent, against the backdrop of the Napoleonic wars. O'Brian renders in riveting detail the life aboard a man-of-war in Nelson's navy: the conversational idiom of the officers in the ward room and the men on the lower deck, the food, the floggings, the mysteries of the wind and the rigging, and the roar of broadsides as the great ships close in battle. - Publisher.",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 3066.0,
+    "t_label": "51:06",
+    "quote": "He was the only one to bid on that. And he was also the publisher who brought in Patrick O'Brien's Naval Master and Commander series. So he was the publisher who brought to the United States, Michael Lewis and his Wall Street finance nonfiction,"
+   }
+  ]
+ },
+ "the-perfect-storm-sebastian-junger": {
+  "slug": "the-perfect-storm-sebastian-junger",
+  "title": "The Perfect Storm",
+  "author": "Sebastian Junger",
+  "is_essay": false,
+  "full_entry": "The Perfect Storm by Sebastian Junger",
+  "year": 1997,
+  "cover_id": 8231807,
+  "cover_url": "https://covers.openlibrary.org/b/id/8231807-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/8231807-L.jpg",
+  "isbn10": "039304016X",
+  "isbn13": "9780393040166",
+  "open_library_url": "https://openlibrary.org/works/OL2670211W",
+  "amazon_url": "https://www.amazon.com/dp/039304016X?tag=podcaststoboo-20",
+  "description": "It was the storm of the century, boasting waves over one hundred feet high --- a tempest created by so rare a combination of factors that meteorologists deemed it \"the perfect storm.\" When it struck in October 1991, there was a virtually no warning. \"She's comin; on, boys, and she's comin' on strong.\" radioed Captain Billy Tyne of the Andrew Gail off the coast of Nova Scotia, and soon afterward the boat and its crew of six disappeared without a trace.\r\nIn a narrative taut with the fury of the elements, Sebastian Junger takes us deep into the heart of the storm, depicting with vivid detail the courage, terror, and awe that surface in such a gale,. Junger illustrates a world of swordfishermen consumed by the dangerous but lucrative trade of offshore fishing ---\"a young man's game, a single man's game\" --- and gives us a glimpse of their lives in the tough fishing port of Gloucester, Massachusetts; he recreates the last moments of the Andrea Gail crew and recounts the daring high-seas rescues that made heroes of some and victims of others, and he weaves together the history of the fishing industry, the science of the storms, and the candid accounts of the people whos lives the storms touched. \r\nThe Perfect Storm is a real-life thriller that leaves us with the taste of salt air on our tongues and a breathless sense of what it feels like to be caught, helpless, in the grip of a force of nature beyond our understanding or control. We know, on the strength of this stark and…",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 3058.0,
+    "t_label": "50:58",
+    "quote": "And Sebastian Younger's perfect storm. Nobody else wanted the perfect storm. They were like, what, it's a book about a boat in a hurricane, whatever."
+   }
+  ]
+ },
+ "the-professor-terry-castle": {
+  "slug": "the-professor-terry-castle",
+  "title": "The Professor",
+  "author": "Terry Castle",
+  "is_essay": true,
+  "full_entry": "The Professor by Terry Castle (Essay)",
+  "year": null,
+  "cover_id": null,
+  "cover_url": "",
+  "cover_url_large": "",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "",
+  "amazon_url": "https://www.amazon.com/s?k=The+Professor+by+Terry+Castle+(Essay)&tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-02",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-02",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2590 - Helen Andrews",
+    "guest": "Helen Andrews",
+    "date": "2026-12-02",
+    "post_path": "joe-rogan/2590-helen-andrews",
+    "t": 8113.58,
+    "t_label": "2:15:13",
+    "quote": "She is a professor of English at Stanford and she wrote a collection of essays called The Professor that is just my favorite book. It's absolutely brilliant."
+   }
+  ]
+ },
+ "annihilation-michel-houellebecq": {
+  "slug": "annihilation-michel-houellebecq",
+  "title": "Annihilation",
+  "author": "Michel Houellebecq",
+  "is_essay": false,
+  "full_entry": "Annihilation by Michel Houellebecq",
+  "year": 2024,
+  "cover_id": null,
+  "cover_url": "",
+  "cover_url_large": "",
+  "isbn10": "0374608431",
+  "isbn13": "9780374608439",
+  "open_library_url": "https://openlibrary.org/works/OL37832967W",
+  "amazon_url": "https://www.amazon.com/dp/0374608431?tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-03",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": 4552.64,
+    "t_label": "1:15:52",
+    "quote": "social organization is huge. Well, you mentioned well back the French novelist, wrote in his most recent novel, Annihilation. I don't know, slightly paraphrase. Any new means of or mode of disseminating free information produces entropy in hierarchical"
+   }
+  ]
+ },
+ "history-of-western-philosophy-bertrand-russell": {
+  "slug": "history-of-western-philosophy-bertrand-russell",
+  "title": "History of Western Philosophy",
+  "author": "Bertrand Russell",
+  "is_essay": false,
+  "full_entry": "History of Western Philosophy by Bertrand Russell",
+  "year": 1945,
+  "cover_id": 405359,
+  "cover_url": "https://covers.openlibrary.org/b/id/405359-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/405359-L.jpg",
+  "isbn10": "0041000455",
+  "isbn13": "9780041000450",
+  "open_library_url": "https://openlibrary.org/works/OL1088357W",
+  "amazon_url": "https://www.amazon.com/dp/0041000455?tag=podcaststoboo-20",
+  "description": "[The author's] purpose is to exhibit philosophy as an integral part of social and political life: not as the isolated speculations of remarkable individuals, but as both an effect and a cause of the character of the various communities in which different systems flourished.-Pref.",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-03",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": 5262.64,
+    "t_label": "1:27:42",
+    "quote": "Who's someone that you want to give some flowers to from history? I've been listening an audiobook to Bertrand Russell's history of Western philosophy, which was published at least 50 years ago. No, it's not as much longer than that. It"
+   }
+  ]
+ },
+ "lord-of-the-flies-william-golding": {
+  "slug": "lord-of-the-flies-william-golding",
+  "title": "Lord of the Flies",
+  "author": "William Golding",
+  "is_essay": false,
+  "full_entry": "Lord of the Flies by William Golding",
+  "year": 1954,
+  "cover_id": 8684447,
+  "cover_url": "https://covers.openlibrary.org/b/id/8684447-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/8684447-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL455327W",
+  "amazon_url": "https://www.amazon.com/s?k=Lord+of+the+Flies+by+William+Golding&tag=podcaststoboo-20",
+  "description": "Lord of the Flies is a 1954 novel by Nobel Prize–winning British author William Golding. The book focuses on a group of British boys stranded on an uninhabited island and their disastrous attempt to govern themselves. Themes include the tension between groupthink and individuality, between rational and emotional reactions, and between morality and immorality.\r\n\r\nThe novel has been generally well received. It was named in the Modern Library 100 Best Novels, reaching number 41 on the editor's list, and 25 on the reader's list. In 2003 it was listed at number 70 on the BBC's The Big Read poll, and in 2005 Time magazine named it as one of the 100 best English-language novels from 1923 to 2005. Time also included the novel in its list of the 100 Best Young-Adult Books of All Time. Popular reading in schools, especially in the English-speaking world, a 2016 UK poll saw Lord of the Flies ranked third in the nation's favourite books from school.\r\n\r\n(From https://en.wikipedia.org/wiki/Lord_of_the_Flies)",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-03",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": 4321.84,
+    "t_label": "1:12:01",
+    "quote": "And I mean it's just it's well quoted, but it's it's beautiful. It's you know Lord of the Flies is probably one of the best visualizations by allegory of what happens after the apocalypse right? You know when there's nothing left it resorts to just"
+   }
+  ]
+ },
+ "parzival-wolfram-von-eschenbach": {
+  "slug": "parzival-wolfram-von-eschenbach",
+  "title": "Parzival",
+  "author": "Wolfram von Eschenbach",
+  "is_essay": false,
+  "full_entry": "Parzival by Wolfram von Eschenbach",
+  "year": 1990,
+  "cover_id": null,
+  "cover_url": "",
+  "cover_url_large": "",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL42729553W",
+  "amazon_url": "https://www.amazon.com/s?k=Parzival+by+Wolfram+von+Eschenbach&tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-03",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": null,
+    "t_label": "",
+    "quote": ""
+   }
+  ]
+ },
+ "the-anglo-saxon-chronicle-various-authors": {
+  "slug": "the-anglo-saxon-chronicle-various-authors",
+  "title": "The Anglo-Saxon Chronicle",
+  "author": "Various Authors",
+  "is_essay": false,
+  "full_entry": "The Anglo-Saxon Chronicle by Various Authors",
+  "year": 2000,
+  "cover_id": null,
+  "cover_url": "",
+  "cover_url_large": "",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL9037137W",
+  "amazon_url": "https://www.amazon.com/s?k=The+Anglo-Saxon+Chronicle+by+Various+Authors&tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-03",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": 2748.8,
+    "t_label": "45:48",
+    "quote": "that was Williams. It was Norman, not English. And you see in the Anglo-Saxon Chronicle, which is like the Saxon I view of the conquest, the view of the conquest from the view of the subjected people."
+   }
+  ]
+ },
+ "the-end-of-history-and-the-last-man-francis-fukuyama": {
+  "slug": "the-end-of-history-and-the-last-man-francis-fukuyama",
+  "title": "The End of History and the Last Man",
+  "author": "Francis Fukuyama",
+  "is_essay": false,
+  "full_entry": "The End of History and the Last Man by Francis Fukuyama",
+  "year": 1992,
+  "cover_id": 18768,
+  "cover_url": "https://covers.openlibrary.org/b/id/18768-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/18768-L.jpg",
+  "isbn10": "0743284550",
+  "isbn13": "9780743284554",
+  "open_library_url": "https://openlibrary.org/works/OL2670501W",
+  "amazon_url": "https://www.amazon.com/dp/0743284550?tag=podcaststoboo-20",
+  "description": "Observing totalitarian and authoritarian governments falling around the world, Fukuyama develops an hypothesis that the end state of all this change will be liberal democracy everywhere (The End of History), and considers how people will react (The Last Man).",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-03",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-03",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "guest": "Dan Jones",
+    "date": "2026-12-03",
+    "post_path": "chris-williamson/the-terrifying-reality-of-life-in-a-medieval-castle-dan-jones-1184",
+    "t": null,
+    "t_label": "",
+    "quote": ""
    }
   ]
  }
