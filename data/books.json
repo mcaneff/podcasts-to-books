@@ -3483,12 +3483,25 @@
   "open_library_url": "https://openlibrary.org/works/OL1884862W",
   "amazon_url": "https://www.amazon.com/dp/039516611X?tag=podcaststoboo-20",
   "description": "This account of the effects of pesticides on the environment launched the environmental movement in America.",
-  "mention_count": 1,
+  "mention_count": 2,
   "podcasters": [
+   "chris-williamson",
    "joe-rogan"
   ],
-  "latest_mention": "2026-08-06",
+  "latest_mention": "2026-12-05",
   "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-05",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker - #1185",
+    "guest": "Ariana Thacker",
+    "date": "2026-12-05",
+    "post_path": "chris-williamson/mould-poisoning-the-hidden-killer-destroying-your-health-ariana-thacker-1185",
+    "t": 3007.04,
+    "t_label": "50:07",
+    "quote": "and DDT and asbestos, right? Like DDT took a Rachel Carson in Silent Spring, noting that do we really want to spring time"
+   },
    {
     "episode_id": "ep_joe-rogan_2026-08-06",
     "podcaster": "joe-rogan",
@@ -5835,12 +5848,24 @@
   "open_library_url": "https://openlibrary.org/works/OL17538120W",
   "amazon_url": "https://www.amazon.com/dp/1594779732?tag=podcaststoboo-20",
   "description": "",
-  "mention_count": 1,
+  "mention_count": 2,
   "podcasters": [
    "joe-rogan"
   ],
-  "latest_mention": "2026-06-24",
+  "latest_mention": "2026-12-04",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-04",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2592 - Taylor McMahon",
+    "guest": "Taylor McMahon",
+    "date": "2026-12-04",
+    "post_path": "joe-rogan/2592-taylor-mcmahon",
+    "t": 4132.04,
+    "t_label": "1:08:52",
+    "quote": "So you have to take the leaves of one plant. I think the leaves contain, I don't remember which one contains DMT. And one contains an MOA inhibitor."
+   },
    {
     "episode_id": "ep_joe-rogan_2026-06-24",
     "podcaster": "joe-rogan",
@@ -23580,12 +23605,24 @@
   "open_library_url": "https://openlibrary.org/works/OL20220162W",
   "amazon_url": "https://www.amazon.com/dp/0465098533?tag=podcaststoboo-20",
   "description": "",
-  "mention_count": 1,
+  "mention_count": 2,
   "podcasters": [
    "joe-rogan"
   ],
-  "latest_mention": "2026-11-24",
+  "latest_mention": "2026-12-04",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-04",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2592 - Taylor McMahon",
+    "guest": "Taylor McMahon",
+    "date": "2026-12-04",
+    "post_path": "joe-rogan/2592-taylor-mcmahon",
+    "t": 5693.04,
+    "t_label": "1:34:53",
+    "quote": "So good. Coyote America, it's called. But he wrote this."
+   },
    {
     "episode_id": "ep_joe-rogan_2026-11-24",
     "podcaster": "joe-rogan",
@@ -24227,6 +24264,76 @@
     "t": null,
     "t_label": "",
     "quote": ""
+   }
+  ]
+ },
+ "amazon-beaming-petru-popescu": {
+  "slug": "amazon-beaming-petru-popescu",
+  "title": "Amazon Beaming",
+  "author": "Petru Popescu",
+  "is_essay": false,
+  "full_entry": "Amazon Beaming by Petru Popescu",
+  "year": 1991,
+  "cover_id": 10141352,
+  "cover_url": "https://covers.openlibrary.org/b/id/10141352-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/10141352-L.jpg",
+  "isbn10": "0356201694",
+  "isbn13": "9780356201696",
+  "open_library_url": "https://openlibrary.org/works/OL11346689W",
+  "amazon_url": "https://www.amazon.com/dp/0356201694?tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-04",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-04",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2592 - Taylor McMahon",
+    "guest": "Taylor McMahon",
+    "date": "2026-12-04",
+    "post_path": "joe-rogan/2592-taylor-mcmahon",
+    "t": 4079.04,
+    "t_label": "1:07:59",
+    "quote": "an established scientific phenomenon. His account became the basis of Petru Popezcu's 1991 book, Amazon Beaming. You know, what's really interesting about that is we're talking about the Amazon and the"
+   }
+  ]
+ },
+ "paradise-lost-john-milton": {
+  "slug": "paradise-lost-john-milton",
+  "title": "Paradise Lost",
+  "author": "John Milton",
+  "is_essay": false,
+  "full_entry": "Paradise Lost by John Milton",
+  "year": 1667,
+  "cover_id": 5992814,
+  "cover_url": "https://covers.openlibrary.org/b/id/5992814-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/5992814-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL810991W",
+  "amazon_url": "https://www.amazon.com/s?k=Paradise+Lost+by+John+Milton&tag=podcaststoboo-20",
+  "description": "John Milton's Paradise Lost is one of the greatest epic poems in the English language. It tells the story of the Fall of Man, a tale of immense drama and excitement, of rebellion and treachery, of innocence pitted against corruption, in which God and Satan fight a bitter battle for control of mankind's destiny. The struggle rages across three worlds - heaven, hell, and earth - as Satan and his band of rebel angels plot their revenge against God. At the center of the conflict are Adam and Eve, who are motivated by all too human temptations but whose ultimate downfall is unyielding love.\r\n\r\nMarked by Milton's characteristic erudition, Paradise Lost is a work epic both in scale and, notoriously, in ambition. For nearly 350 years, it has held generation upon generation of audiences in rapt attention, and its profound influence can be seen in almost every corner of Western culture.",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-04",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-04",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2592 - Taylor McMahon",
+    "guest": "Taylor McMahon",
+    "date": "2026-12-04",
+    "post_path": "joe-rogan/2592-taylor-mcmahon",
+    "t": 1615.14,
+    "t_label": "26:55",
+    "quote": "So he translates it into Latin as Lucifer, which is Latin for morning star. And then it gets, and then it gets used in paradise, lost inappropriately as a name Lucifer. Oh, there's not even, we don't even know the, the guy's name."
    }
   ]
  }
