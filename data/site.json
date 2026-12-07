@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-07",
  "recent_days": 90,
  "top_alltime": [
   "man-s-search-for-meaning-viktor-frankl",
@@ -12,22 +12,22 @@
   "fingerprints-of-the-gods-graham-hancock",
   "meditations-marcus-aurelius",
   "models-mark-manson",
-  "seveneves-neal-stephenson",
-  "the-evolution-of-desire-david-buss"
+  "red-rising-pierce-brown",
+  "seveneves-neal-stephenson"
  ],
  "top_recent": [
   "can-t-hurt-me-david-goggins",
+  "harry-potter-series-j-k-rowling",
   "the-book-of-enoch-enoch",
   "alice-in-wonderland-lewis-carroll",
   "cobalt-red-siddharth-kara",
   "coyote-america-dan-flores",
   "die-with-zero-bill-perkins",
-  "harry-potter-series-j-k-rowling",
+  "dungeon-crawler-carl-matt-dinniman",
   "one-flew-over-the-cuckoo-s-nest-ken-kesey",
+  "red-rising-pierce-brown",
   "the-alchemist-paulo-coelho",
-  "the-secret-rhonda-byrne",
-  "the-war-of-art-stephen-pressfield",
-  "the-wisdom-of-insecurity-alan-watts"
+  "the-secret-rhonda-byrne"
  ],
  "podcasters": {
   "chris-williamson": {
@@ -40,11 +40,11 @@
     "the-psychology-of-money-morgan-housel",
     "the-subtle-art-of-not-giving-a-f-ck-mark-manson",
     "models-mark-manson",
+    "red-rising-pierce-brown",
     "seveneves-neal-stephenson",
     "the-evolution-of-desire-david-buss",
     "12-rules-for-life-jordan-peterson",
-    "four-thousand-weeks-oliver-burkeman",
-    "red-rising-pierce-brown"
+    "dungeon-crawler-carl-matt-dinniman"
    ]
   },
   "lex-fridman": {
@@ -100,8 +100,8 @@
   }
  },
  "counts": {
-  "books": 613,
-  "episodes": 255,
-  "mentions": 850
+  "books": 634,
+  "episodes": 256,
+  "mentions": 878
  }
 }
