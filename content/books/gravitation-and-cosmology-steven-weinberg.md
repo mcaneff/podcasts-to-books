@@ -1,8 +1,8 @@
 +++
-title = "Gravitation and Cosmology"
+title = "Gravitation and Cosmology: Principles and Applications of the General Theory of Relativity"
 author = "Steven Weinberg"
 book = "gravitation-and-cosmology-steven-weinberg"
-description = "Mentioned in 1 podcast episode"
-date = "2026-01-26T00:00:00"
+description = "Mentioned in 2 podcast episodes"
+date = "2026-12-07T00:00:00"
 type = "book"
 +++

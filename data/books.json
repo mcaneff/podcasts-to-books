@@ -10374,12 +10374,24 @@
   "open_library_url": "https://openlibrary.org/works/OL1892617W",
   "amazon_url": "https://www.amazon.com/dp/0553052438?tag=podcaststoboo-20",
   "description": "Stephen Hawking's ‘A Brief History of Time* has become an international publishing phenomenon. Translated into thirty languages, it has sold over ten million copies worldwide and lives on as a science book that continues to captivate and inspire new readers each year. When it was first published in 1988 the ideas discussed in it were at the cutting edge of what was then known about the universe. In the intervening twenty years there have been extraordinary advances in the technology of observing both the micro- and macro-cosmic world. Indeed, during that time cosmology and the theoretical sciences have entered a new golden age . Professor Hawking is one of the major scientists and thinkers to have contributed to this renaissance.",
-  "mention_count": 1,
+  "mention_count": 2,
   "podcasters": [
    "curt-jaimungal"
   ],
-  "latest_mention": "2026-02-16",
+  "latest_mention": "2026-12-07",
   "mentions": [
+   {
+    "episode_id": "ep_curt-jaimungal_2026-12-07",
+    "podcaster": "curt-jaimungal",
+    "podcaster_name": "Theories of Everything",
+    "episode_title": "Igor Pikovski: If This Detector Clicks, It Will Make Physics History",
+    "guest": "Igor Pikovski",
+    "date": "2026-12-07",
+    "post_path": "curt-jaimungal/igor-pikovski-if-this-detector-clicks-it-will-make-physics-history",
+    "t": 5412.22,
+    "t_label": "1:30:12",
+    "quote": "remember I what for example just to mention I mean maybe I have to go but just to mention I read talking when I was a teenager I didn't I said anything like brief history of time I thought it was cool but I didn't I said anything luckily later I came across Kip Thorns book what was called"
+   },
    {
     "episode_id": "ep_curt-jaimungal_2026-02-16",
     "podcaster": "curt-jaimungal",
@@ -10952,41 +10964,6 @@
     "t": 509.0,
     "t_label": "8:29",
     "quote": "Well, it's a power of words. Which by the way, you know, when Bobby decided to run and he, and I talk about this, my book, unscripted. But when he came on your podcast, was a game changer."
-   }
-  ]
- },
- "gravitation-and-cosmology-steven-weinberg": {
-  "slug": "gravitation-and-cosmology-steven-weinberg",
-  "title": "Gravitation and Cosmology",
-  "author": "Steven Weinberg",
-  "is_essay": false,
-  "full_entry": "Gravitation and Cosmology by Steven Weinberg",
-  "year": 1972,
-  "cover_id": 307361,
-  "cover_url": "https://covers.openlibrary.org/b/id/307361-M.jpg",
-  "cover_url_large": "https://covers.openlibrary.org/b/id/307361-L.jpg",
-  "isbn10": "0471925675",
-  "isbn13": "9780471925675",
-  "open_library_url": "https://openlibrary.org/works/OL3398933W",
-  "amazon_url": "https://www.amazon.com/dp/0471925675?tag=podcaststoboo-20",
-  "description": "Weinberg's 1972 work, in his description, had two purposes. The first was practical to bring together and assess the wealth of data provided over the previous decade while realizing that newer data would come in even as the book was being printed. He hoped the comprehensive picture would prepare the reader and himself to that new data as it emerged. The second was to produce a textbook about general relativity in which geometric ideas were not given a starring role for (in his words) too great an emphasis on geometry can only obscure the deep connections between gravitation and the rest of physics.",
-  "mention_count": 1,
-  "podcasters": [
-   "curt-jaimungal"
-  ],
-  "latest_mention": "2026-01-26",
-  "mentions": [
-   {
-    "episode_id": "ep_curt-jaimungal_2026-01-26",
-    "podcaster": "curt-jaimungal",
-    "podcaster_name": "Theories of Everything",
-    "episode_title": "Subir Sarkar: Why Dark Energy is a Local Illusion",
-    "guest": "Subir Sarkar",
-    "date": "2026-01-26",
-    "post_path": "curt-jaimungal/subir-sarkar-why-dark-energy-is-a-local-illusion",
-    "t": 3752.52,
-    "t_label": "1:02:32",
-    "quote": "This is a restatement of the Friedman-Lemath equation which is the work force of standard cosmology. And that equation is derived assuming exact asitropy and homogeneity, the so-called"
    }
   ]
  },
@@ -25154,6 +25131,53 @@
     "t": null,
     "t_label": "",
     "quote": ""
+   }
+  ]
+ },
+ "gravitation-and-cosmology-steven-weinberg": {
+  "slug": "gravitation-and-cosmology-steven-weinberg",
+  "title": "Gravitation and Cosmology: Principles and Applications of the General Theory of Relativity",
+  "author": "Steven Weinberg",
+  "is_essay": false,
+  "full_entry": "Gravitation and Cosmology: Principles and Applications of the General Theory of Relativity by Steven Weinberg",
+  "year": 1972,
+  "cover_id": 307361,
+  "cover_url": "https://covers.openlibrary.org/b/id/307361-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/307361-L.jpg",
+  "isbn10": "0471925675",
+  "isbn13": "9780471925675",
+  "open_library_url": "https://openlibrary.org/works/OL3398933W",
+  "amazon_url": "https://www.amazon.com/dp/0471925675?tag=podcaststoboo-20",
+  "description": "Weinberg's 1972 work, in his description, had two purposes. The first was practical to bring together and assess the wealth of data provided over the previous decade while realizing that newer data would come in even as the book was being printed. He hoped the comprehensive picture would prepare the reader and himself to that new data as it emerged. The second was to produce a textbook about general relativity in which geometric ideas were not given a starring role for (in his words) too great an emphasis on geometry can only obscure the deep connections between gravitation and the rest of physics.",
+  "mention_count": 2,
+  "podcasters": [
+   "curt-jaimungal"
+  ],
+  "latest_mention": "2026-12-07",
+  "mentions": [
+   {
+    "episode_id": "ep_curt-jaimungal_2026-12-07",
+    "podcaster": "curt-jaimungal",
+    "podcaster_name": "Theories of Everything",
+    "episode_title": "Igor Pikovski: If This Detector Clicks, It Will Make Physics History",
+    "guest": "Igor Pikovski",
+    "date": "2026-12-07",
+    "post_path": "curt-jaimungal/igor-pikovski-if-this-detector-clicks-it-will-make-physics-history",
+    "t": null,
+    "t_label": "",
+    "quote": ""
+   },
+   {
+    "episode_id": "ep_curt-jaimungal_2026-01-26",
+    "podcaster": "curt-jaimungal",
+    "podcaster_name": "Theories of Everything",
+    "episode_title": "Subir Sarkar: Why Dark Energy is a Local Illusion",
+    "guest": "Subir Sarkar",
+    "date": "2026-01-26",
+    "post_path": "curt-jaimungal/subir-sarkar-why-dark-energy-is-a-local-illusion",
+    "t": 3752.52,
+    "t_label": "1:02:32",
+    "quote": "This is a restatement of the Friedman-Lemath equation which is the work force of standard cosmology. And that equation is derived assuming exact asitropy and homogeneity, the so-called"
    }
   ]
  }
