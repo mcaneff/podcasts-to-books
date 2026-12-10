@@ -12418,41 +12418,6 @@
    }
   ]
  },
- "no-more-mr-nice-guy-robert-glover": {
-  "slug": "no-more-mr-nice-guy-robert-glover",
-  "title": "No More Mr. Nice Guy",
-  "author": "Robert Glover",
-  "is_essay": false,
-  "full_entry": "No More Mr. Nice Guy by Robert Glover",
-  "year": 2001,
-  "cover_id": 513564,
-  "cover_url": "https://covers.openlibrary.org/b/id/513564-M.jpg",
-  "cover_url_large": "https://covers.openlibrary.org/b/id/513564-L.jpg",
-  "isbn10": "0762419709",
-  "isbn13": "9780762419708",
-  "open_library_url": "https://openlibrary.org/works/OL8502474W",
-  "amazon_url": "https://www.amazon.com/dp/0762419709?tag=podcaststoboo-20",
-  "description": "Debunks the \"nice guy syndrome,\" the need to please others at one's own expense with the hope of receiving happiness, love, and fulfillment, and offers advice for how to rediscover oneself, revive one's sex life, and build better relationships with others.",
-  "mention_count": 1,
-  "podcasters": [
-   "chris-williamson"
-  ],
-  "latest_mention": "2025-06-30",
-  "mentions": [
-   {
-    "episode_id": "ep_chris-williamson_2025-06-30",
-    "podcaster": "chris-williamson",
-    "podcaster_name": "Modern Wisdom",
-    "episode_title": "#961 - Mark Manson - 19 Raw Lessons To Not Mess Up Your Life",
-    "guest": "",
-    "date": "2025-06-30",
-    "post_path": "chris-williamson/961-mark-manson-19-raw-lessons-to-not-mess-up-your-life",
-    "t": 4301.54,
-    "t_label": "1:11:41",
-    "quote": "Apparently she was on the phone with George's brother, just like 20 or something, some young guy. And she's driving in the car on her own and she sees two young boys fighting by the side"
-   }
-  ]
- },
  "models-mark-manson": {
   "slug": "models-mark-manson",
   "title": "Models: Attract Women Through Honesty",
@@ -23585,12 +23550,24 @@
   "open_library_url": "https://openlibrary.org/works/OL24470527W",
   "amazon_url": "https://www.amazon.com/s?k=The+Book+of+Enoch+by+Enoch&tag=podcaststoboo-20",
   "description": "",
-  "mention_count": 3,
+  "mention_count": 4,
   "podcasters": [
    "joe-rogan"
   ],
-  "latest_mention": "2026-11-19",
+  "latest_mention": "2026-12-09",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-09",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2594 - Luke Reagan",
+    "guest": "Luke Reagan",
+    "date": "2026-12-09",
+    "post_path": "joe-rogan/2594-luke-reagan",
+    "t": 8710.16,
+    "t_label": "2:25:10",
+    "quote": "or I listen to the bible on audio and lately I've been I had a podcast a couple days ago where we talked about the book of Enoch with Taylor McMahon and I went back over it that's good it's really interesting so I started going back over the book of Enoch I started re-listening to it again and it's"
+   },
    {
     "episode_id": "ep_joe-rogan_2026-11-19",
     "podcaster": "joe-rogan",
@@ -25225,6 +25202,123 @@
     "t": 8434.2,
     "t_label": "2:20:34",
     "quote": "And it's the same thing. It's like this, there's this root turning pro. Thank you."
+   }
+  ]
+ },
+ "kon-tiki-thor-heyerdahl": {
+  "slug": "kon-tiki-thor-heyerdahl",
+  "title": "Kon-Tiki",
+  "author": "Thor Heyerdahl",
+  "is_essay": false,
+  "full_entry": "Kon-Tiki by Thor Heyerdahl",
+  "year": 1949,
+  "cover_id": 1019938,
+  "cover_url": "https://covers.openlibrary.org/b/id/1019938-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/1019938-L.jpg",
+  "isbn10": "1568392273",
+  "isbn13": "9781568392271",
+  "open_library_url": "https://openlibrary.org/works/OL2292673W",
+  "amazon_url": "https://www.amazon.com/dp/1568392273?tag=podcaststoboo-20",
+  "description": "Presents the Kon-Tiki expedition led by explorer Thor Heyerdahl as he and his crew travel from South America and Polynesia on a raft made from balsa wood.",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-09",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-09",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2594 - Luke Reagan",
+    "guest": "Luke Reagan",
+    "date": "2026-12-09",
+    "post_path": "joe-rogan/2594-luke-reagan",
+    "t": null,
+    "t_label": "",
+    "quote": ""
+   }
+  ]
+ },
+ "no-more-mr-nice-guy-robert-a-glover": {
+  "slug": "no-more-mr-nice-guy-robert-a-glover",
+  "title": "No More Mr. Nice Guy",
+  "author": "Robert A. Glover",
+  "is_essay": false,
+  "full_entry": "No More Mr. Nice Guy by Robert A. Glover",
+  "year": 2001,
+  "cover_id": 513564,
+  "cover_url": "https://covers.openlibrary.org/b/id/513564-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/513564-L.jpg",
+  "isbn10": "0762419709",
+  "isbn13": "9780762419708",
+  "open_library_url": "https://openlibrary.org/works/OL8502474W",
+  "amazon_url": "https://www.amazon.com/dp/0762419709?tag=podcaststoboo-20",
+  "description": "Debunks the \"nice guy syndrome,\" the need to please others at one's own expense with the hope of receiving happiness, love, and fulfillment, and offers advice for how to rediscover oneself, revive one's sex life, and build better relationships with others.",
+  "mention_count": 2,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-10",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-10",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "Why Your 20s Should Suck (if you do them right) - Dr Meg Jay - #1187",
+    "guest": "Meg Jay",
+    "date": "2026-12-10",
+    "post_path": "chris-williamson/why-your-20s-should-suck-if-you-do-them-right-dr-meg-jay-1187",
+    "t": 1794.16,
+    "t_label": "29:54",
+    "quote": "gonna I'm gonna learn what I like but if you're not careful you fall backward into relationships that are wrong right the same thing from uh Dr. Robert Glover who uh wrote uh no more Miss nice guy and he's got this line which is interesting because people don't really talk about the"
+   },
+   {
+    "episode_id": "ep_chris-williamson_2025-06-30",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "#961 - Mark Manson - 19 Raw Lessons To Not Mess Up Your Life",
+    "guest": "",
+    "date": "2025-06-30",
+    "post_path": "chris-williamson/961-mark-manson-19-raw-lessons-to-not-mess-up-your-life",
+    "t": 4301.54,
+    "t_label": "1:11:41",
+    "quote": "Apparently she was on the phone with George's brother, just like 20 or something, some young guy. And she's driving in the car on her own and she sees two young boys fighting by the side"
+   }
+  ]
+ },
+ "the-defining-decade-meg-jay": {
+  "slug": "the-defining-decade-meg-jay",
+  "title": "The Defining Decade",
+  "author": "Meg Jay",
+  "is_essay": false,
+  "full_entry": "The Defining Decade by Meg Jay",
+  "year": 2012,
+  "cover_id": 12132013,
+  "cover_url": "https://covers.openlibrary.org/b/id/12132013-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/12132013-L.jpg",
+  "isbn10": "0446561762",
+  "isbn13": "9780446561761",
+  "open_library_url": "https://openlibrary.org/works/OL16263576W",
+  "amazon_url": "https://www.amazon.com/dp/0446561762?tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "chris-williamson"
+  ],
+  "latest_mention": "2026-12-10",
+  "mentions": [
+   {
+    "episode_id": "ep_chris-williamson_2026-12-10",
+    "podcaster": "chris-williamson",
+    "podcaster_name": "Modern Wisdom",
+    "episode_title": "Why Your 20s Should Suck (if you do them right) - Dr Meg Jay - #1187",
+    "guest": "Meg Jay",
+    "date": "2026-12-10",
+    "post_path": "chris-williamson/why-your-20s-should-suck-if-you-do-them-right-dr-meg-jay-1187",
+    "t": 79.92,
+    "t_label": "1:19",
+    "quote": "um that they're going to be the best years of their lives um it used to be that the 20s don't matter but I I would like to believe that the defining decade came along and changed that I think people do know the 20s really matter a lot but I think now they're hearing or sort of seeing on social media oh"
    }
   ]
  }
