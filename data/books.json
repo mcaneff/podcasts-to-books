@@ -25321,5 +25321,75 @@
     "quote": "um that they're going to be the best years of their lives um it used to be that the 20s don't matter but I I would like to believe that the defining decade came along and changed that I think people do know the 20s really matter a lot but I think now they're hearing or sort of seeing on social media oh"
    }
   ]
+ },
+ "picking-cotton-jennifer-thompson-cannino-and-ronald-cotton": {
+  "slug": "picking-cotton-jennifer-thompson-cannino-and-ronald-cotton",
+  "title": "Picking Cotton",
+  "author": "Jennifer Thompson-Cannino and Ronald Cotton",
+  "is_essay": false,
+  "full_entry": "Picking Cotton by Jennifer Thompson-Cannino and Ronald Cotton",
+  "year": 2009,
+  "cover_id": 7074345,
+  "cover_url": "https://covers.openlibrary.org/b/id/7074345-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/7074345-L.jpg",
+  "isbn10": "0312376537",
+  "isbn13": "9780312376536",
+  "open_library_url": "https://openlibrary.org/works/OL12048875W",
+  "amazon_url": "https://www.amazon.com/dp/0312376537?tag=podcaststoboo-20",
+  "description": "The story behind the unlikely friendship which developed between the accused rapist Ronald Cotton--who served eleven years in prison for a crime he didn't commit--and his accuser, Jennifer Thompson, raped at knifepoint by a man who broke into her apartment while she slept.",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-10",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-10",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2595 - Jessica Jackson & Josh Dubin",
+    "guest": "Jessica Jackson & Josh Dubin",
+    "date": "2026-12-10",
+    "post_path": "joe-rogan/2595-jessica-jackson-josh-dubin",
+    "t": 6383.2,
+    "t_label": "1:46:23",
+    "quote": "Excuse me rapist sorry when they found the real rapist and he actually admitted it and it committed other rapes. She wrote a book called picking cotton which is a fascinating read and went on a tour around the country with him teaching people about this phenomenon of confabulation and how dangerous suggestive IDs are…"
+   }
+  ]
+ },
+ "princes-and-thieves-matthew-cole": {
+  "slug": "princes-and-thieves-matthew-cole",
+  "title": "Princes and Thieves",
+  "author": "Matthew Cole",
+  "is_essay": false,
+  "full_entry": "Princes and Thieves by Matthew Cole",
+  "year": 2026,
+  "cover_id": 15284027,
+  "cover_url": "https://covers.openlibrary.org/b/id/15284027-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/15284027-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL46550309W",
+  "amazon_url": "https://www.amazon.com/s?k=Princes+and+Thieves+by+Matthew+Cole&tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-10",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-10",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2595 - Jessica Jackson & Josh Dubin",
+    "guest": "Jessica Jackson & Josh Dubin",
+    "date": "2026-12-10",
+    "post_path": "joe-rogan/2595-jessica-jackson-josh-dubin",
+    "t": 3582.0,
+    "t_label": "59:42",
+    "quote": "And I had to have a moment where I had to think to myself, wait a second, this is a book that was published a few weeks ago by Simon and Schuster. And the exact title is called Princes and Thieves, Jared Kushner and Muhammad bin Zayad's secret plot to remake the Middle East. And the book accuses him while he's serving…"
+   }
+  ]
  }
 }
