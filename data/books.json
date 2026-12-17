@@ -3507,13 +3507,25 @@
   "open_library_url": "https://openlibrary.org/works/OL1884862W",
   "amazon_url": "https://www.amazon.com/dp/039516611X?tag=podcaststoboo-20",
   "description": "This account of the effects of pesticides on the environment launched the environmental movement in America.",
-  "mention_count": 2,
+  "mention_count": 3,
   "podcasters": [
    "chris-williamson",
    "joe-rogan"
   ],
-  "latest_mention": "2026-12-05",
+  "latest_mention": "2026-12-15",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-15",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2596 - William Shatner",
+    "guest": "William Shatner",
+    "date": "2026-12-15",
+    "post_path": "joe-rogan/2596-william-shatner",
+    "t": 2081.2,
+    "t_label": "34:41",
+    "quote": "I've been, I've been a, a evangelist for the planet for 60 years. Rachel Carson wrote the book, Silent Spring. I read it."
+   },
    {
     "episode_id": "ep_chris-williamson_2026-12-05",
     "podcaster": "chris-williamson",
@@ -3756,12 +3768,24 @@
   "open_library_url": "https://openlibrary.org/works/OL272896W",
   "amazon_url": "https://www.amazon.com/dp/0929385225?tag=podcaststoboo-20",
   "description": "William Cooper gives us an idea what is New World Order's meanings...",
-  "mention_count": 1,
+  "mention_count": 2,
   "podcasters": [
    "joe-rogan"
   ],
-  "latest_mention": "2026-07-30",
+  "latest_mention": "2026-12-16",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-16",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2597 - Timothy Alberino",
+    "guest": "Timothy Alberino",
+    "date": "2026-12-16",
+    "post_path": "joe-rogan/2597-timothy-alberino",
+    "t": 7470.7,
+    "t_label": "2:04:30",
+    "quote": "He wrote a lot of wacky things though. Yes, behold, a pale horse. He went down guns blazing, right?"
+   },
    {
     "episode_id": "ep_joe-rogan_2026-07-30",
     "podcaster": "joe-rogan",
@@ -10912,12 +10936,24 @@
   "open_library_url": "https://openlibrary.org/works/OL24539387W",
   "amazon_url": "https://www.amazon.com/dp/1510766804?tag=podcaststoboo-20",
   "description": "",
-  "mention_count": 2,
+  "mention_count": 3,
   "podcasters": [
    "joe-rogan"
   ],
-  "latest_mention": "2026-11-25",
+  "latest_mention": "2026-12-15",
   "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-15",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2596 - William Shatner",
+    "guest": "William Shatner",
+    "date": "2026-12-15",
+    "post_path": "joe-rogan/2596-william-shatner",
+    "t": 7375.32,
+    "t_label": "2:02:55",
+    "quote": "Yeah. If you really want to freak out, read the real Anthony Fauci. It's a book."
+   },
    {
     "episode_id": "ep_joe-rogan_2026-11-25",
     "podcaster": "joe-rogan",
@@ -25402,6 +25438,76 @@
     "t": 3582.0,
     "t_label": "59:42",
     "quote": "And I had to have a moment where I had to think to myself, wait a second, this is a book that was published a few weeks ago by Simon and Schuster. And the exact title is called Princes and Thieves, Jared Kushner and Muhammad bin Zayad's secret plot to remake the Middle East. And the book accuses him while he's serving…"
+   }
+  ]
+ },
+ "antiquities-of-the-jews-flavius-josephus": {
+  "slug": "antiquities-of-the-jews-flavius-josephus",
+  "title": "Antiquities of the Jews",
+  "author": "Flavius Josephus",
+  "is_essay": false,
+  "full_entry": "Antiquities of the Jews by Flavius Josephus",
+  "year": 1900,
+  "cover_id": 6839238,
+  "cover_url": "https://covers.openlibrary.org/b/id/6839238-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/6839238-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL15876567W",
+  "amazon_url": "https://www.amazon.com/s?k=Antiquities+of+the+Jews+by+Flavius+Josephus&tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-16",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-16",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2597 - Timothy Alberino",
+    "guest": "Timothy Alberino",
+    "date": "2026-12-16",
+    "post_path": "joe-rogan/2597-timothy-alberino",
+    "t": 9675.7,
+    "t_label": "2:41:15",
+    "quote": "I think Maccabees was written in the Second Century BC. So this says in Josephus, the antiquities of the Jews, two, two, three, Josephus describes Egyptians forcing the Israelites to dig canals, build city walls and embankments. And then as they set them also to build pyramids and buy all this, war them out."
+   }
+  ]
+ },
+ "birthright-timothy-alberino": {
+  "slug": "birthright-timothy-alberino",
+  "title": "Birthright",
+  "author": "Timothy Alberino",
+  "is_essay": false,
+  "full_entry": "Birthright by Timothy Alberino",
+  "year": 2020,
+  "cover_id": 15225561,
+  "cover_url": "https://covers.openlibrary.org/b/id/15225561-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/15225561-L.jpg",
+  "isbn10": "",
+  "isbn13": "",
+  "open_library_url": "https://openlibrary.org/works/OL30588701W",
+  "amazon_url": "https://www.amazon.com/s?k=Birthright+by+Timothy+Alberino&tag=podcaststoboo-20",
+  "description": "",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-16",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-16",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2597 - Timothy Alberino",
+    "guest": "Timothy Alberino",
+    "date": "2026-12-16",
+    "post_path": "joe-rogan/2597-timothy-alberino",
+    "t": 8682.7,
+    "t_label": "2:24:42",
+    "quote": "That there is a scenario that's unfolding. I wrote a book called Birthright and I unpack this idea. It's theological. I unpack this theological idea that sort of crescendos in what I call the revealing of the alien presence."
    }
   ]
  }

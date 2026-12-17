@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "recent_days": 90,
  "top_alltime": [
   "man-s-search-for-meaning-viktor-frankl",
@@ -26,8 +26,8 @@
   "harry-potter-series-j-k-rowling",
   "one-flew-over-the-cuckoo-s-nest-ken-kesey",
   "red-rising-pierce-brown",
-  "the-secret-rhonda-byrne",
-  "the-terminal-list-jack-carr"
+  "silent-spring-rachel-carson",
+  "the-real-anthony-fauci-robert-f-kennedy-jr"
  ],
  "podcasters": {
   "chris-williamson": {
@@ -78,7 +78,7 @@
     "one-flew-over-the-cuckoo-s-nest-ken-kesey",
     "the-book-of-ezekiel-ezekiel",
     "the-book-of-five-rings-miyamoto-musashi",
-    "the-war-of-art-stephen-pressfield"
+    "the-real-anthony-fauci-robert-f-kennedy-jr"
    ]
   },
   "curt-jaimungal": {
@@ -100,8 +100,8 @@
   }
  },
  "counts": {
-  "books": 639,
-  "episodes": 262,
-  "mentions": 889
+  "books": 641,
+  "episodes": 264,
+  "mentions": 894
  }
 }
