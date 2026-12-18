@@ -4,20 +4,20 @@ draft = false
 title = '#1072 - Dr Debra Soh - Why Nobody is Having Sex Anymore (& why it matters)'
 type = "post"
 podcaster = 'chris-williamson'
+seo_title = "Books Mentioned on Modern Wisdom #1072 – Dr Debra Soh - Why Nobody is Having Sex Anymore (& why it matters)"
+guest = ""
+guests = []
+books_display = ["A Court of Thorns and Roses by Sarah J. Maas", "Fifty Shades of Grey by E.L. James"]
+description = "Chris Williamson mentions 2 books on Modern Wisdom #1072: A Court of Thorns and Roses by Sarah J. Maas and Fifty Shades of Grey by E.L. James."
 +++
 
-Dr Debra Soh is a neuroscientist, sex researcher, political commentator, and author.
+Every book that comes up in this conversation.
 
-Why are we more connected than ever—but having less sex? Technology promised endless connection, but many people feel more isolated than ever. With sexlessness increasing, what’s causing the modern “sex recession,” and what can be done about it?
-
-Expect to learn if people having less sex is a big deal or not, what the current state of modern sexual activity is, when the sex recession started and if rising hypergamy was a factor, if the role of porn attributed to the sex recession and the shocking new neuroscience of porn use, why looksmaxxing and plastic surgery are on the rise, the role of social media and smartphones had in growing sexlessness, what can be done top-down to fix the sex recession and much more…
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB2144703262.mp3?updated=1773251378" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [A Court of Thorns and Roses by Sarah J. Maas](https://www.amazon.com/s?k=A+Court+of+Thorns+and+Roses+by+Sarah+J.+Maas&tag=podcaststoboo-20)
-- [Fifty Shades of Grey by E.L. James](https://www.amazon.com/s?k=Fifty+Shades+of+Grey+by+E.L.+James&tag=podcaststoboo-20)
+{{< episode-books >}}

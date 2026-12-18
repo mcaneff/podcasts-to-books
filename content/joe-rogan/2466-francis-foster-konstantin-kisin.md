@@ -4,26 +4,20 @@ draft = false
 title = '#2466 - Francis Foster & Konstantin Kisin'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2466 – Francis Foster & Konstantin Kisin"
+guest = "Francis Foster & Konstantin Kisin"
+guests = ["Francis Foster", "Konstantin Kisin"]
+books_display = ["Chaos by Tom O'Neill", "Do Androids Dream of Electric Sheep by Philip K. Dick", "Fighting Terrorism by Benjamin Netanyahu", "Man's Search for Meaning by Viktor Frankl"]
+description = "Joe Rogan, Francis Foster and Konstantin Kisin mention 4 books on the Joe Rogan Experience #2466: Chaos by Tom O'Neill, Do Androids Dream of Electric Sheep by Philip K. Dick, Fighting Terrorism by Benjamin Netanyahu and 1 more."
 +++
 
-Francis Foster is a comic and author of "Classroom Confidential: The Truth About Being a Teacher and Why You Should Never Become One." Konstantin Kisin is a political commentator and author of "An Immigrant's Love Letter to the West." Together, they host the podcast "Triggernometry."www.youtube.com/@triggerpod
+Every book that comes up in this conversation.
 
-www.subfrancis.co.ukwww.francisfoster.co.uk
-
-www.konstantinkisin.com
-
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT6188587702.mp3?updated=1773249543" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Chaos by Tom O'Neill](https://www.amazon.com/s?k=Chaos+by+Tom+O'Neill&tag=podcaststoboo-20)
-- [Do Androids Dream of Electric Sheep by Philip K. Dick](https://www.amazon.com/s?k=Do+Androids+Dream+of+Electric+Sheep+by+Philip+K.+Dick&tag=podcaststoboo-20)
-- [Fighting Terrorism by Benjamin Netanyahu](https://www.amazon.com/s?k=Fighting+Terrorism+by+Benjamin+Netanyahu&tag=podcaststoboo-20)
-- [Man's Search for Meaning by Viktor Frankl](https://www.amazon.com/s?k=Man's+Search+for+Meaning+by+Viktor+Frankl&tag=podcaststoboo-20)
+{{< episode-books >}}

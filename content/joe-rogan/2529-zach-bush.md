@@ -2,6 +2,8 @@
 date = "2026-07-22T00:00:00"
 draft = false
 title = "#2529 - Zach Bush"
+seo_title = "Books Mentioned on Joe Rogan #2529 – Zach Bush"
+description = "Joe Rogan and Zach Bush mention 1 book on the Joe Rogan Experience #2529: The Lost City of Z by David Grann."
 type = "post"
 podcaster = "joe-rogan"
 episode_id = "ep_joe-rogan_2026-07-22"
@@ -11,17 +13,13 @@ books = ["the-lost-city-of-z-david-grann"]
 books_display = ["The Lost City of Z by David Grann"]
 +++
 
-Zach Bush,&nbsp;MD,&nbsp;&nbsp;is a physician specializing in internal medicine, endocrinology, and hospice care. He is the founder of Seraphic Group and Farmer’s Footprint, a nonprofit dedicated to regenerative agriculture.www.youtube.com/zachbushmdwww.farmersfootprint.uswww.seraphicgroup.comwww.zachbushmd.com
-
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT6631073592.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

@@ -4,17 +4,20 @@ draft = false
 title = "Curt Jaimungal: General Relativity Is NOT Deterministic (Here's the Proof)"
 type = "post"
 podcaster = "curt-jaimungal"
+seo_title = "Books Mentioned on Theories of Everything – Curt Jaimungal: General Relativity Is NOT Deterministic (Here's the Proof)"
+guest = ""
+guests = []
+books_display = ["Emperor's New Mind by Roger Penrose"]
+description = "Curt Jaimungal mentions 1 book on Theories of Everything: Emperor's New Mind by Roger Penrose."
 +++
 
-Many people think physics / reality is either guided by a probabilistic distribution or is “determined.” Actually, there’s a third, far‐more unsettling option. Curt Jaimungal explains why Einstein’s general relativity isn't actually deterministic. He discusses how Cauchy horizons and closed time-like curves break predictability, showing that math and physics don't always guarantee a set future for our universe. This is a solo deep‑dive. One that he's been meaning to make for a while.
+Every book that comes up in this conversation.
 
-As a listener of TOE you can get a special 20% off discount to The Economist and all it has to offer!
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://s.gum.fm/s-62d83916a854b1cc0031878d/pscrb.fm/rss/p/traffic.megaphone.fm/TEMI6514364715.mp3?updated=1773331907" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Emperor's New Mind by Roger Penrose](https://www.amazon.com/s?k=Emperor's+New+Mind+by+Roger+Penrose&tag=podcaststoboo-20)
+{{< episode-books >}}

@@ -2,6 +2,8 @@
 date = "2025-05-05T00:00:00"
 draft = false
 title = "#468 – Janna Levin: Black Holes, Wormholes, Aliens, Paradoxes & Extra Dimensions"
+seo_title = "Books Mentioned on Lex Fridman #468 – Janna Levin: Black Holes, Wormholes, Aliens, Paradoxes & Extra Dimensions"
+description = "Lex Fridman and Janna Levin mention 4 books on the Lex Fridman Podcast #468: How the Universe Got Its Spots by Janna Levin, A Madman Dreams of Turing Machines by Janna Levin, Black Hole Blues and Other Songs from Outer Space by Janna Levin and 1 more."
 type = "post"
 podcaster = "lex-fridman"
 episode_id = "ep_lex-fridman_2025-05-05"
@@ -11,14 +13,13 @@ books = ["how-the-universe-got-its-spots-janna-levin", "a-madman-dreams-of-turin
 books_display = ["How the Universe Got Its Spots by Janna Levin", "A Madman Dreams of Turing Machines by Janna Levin", "Black Hole Blues and Other Songs from Outer Space by Janna Levin", "Black Hole Survival Guide by Janna Levin"]
 +++
 
-Janna Levin is a theoretical physicist and cosmologist specializing in black holes, cosmology of extra dimensions, topology of the universe, and gravitational waves.<br />
-Thank you for listening ❤ Check out our
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_janna_levin.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

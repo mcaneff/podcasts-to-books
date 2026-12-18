@@ -2,6 +2,8 @@
 date = "2026-11-12T00:00:00"
 draft = false
 title = "#2580 - Kenneth Lacovara"
+seo_title = "Books Mentioned on Joe Rogan #2580 – Kenneth Lacovara"
+description = "Joe Rogan and Kenneth Lacovara mention 4 books on the Joe Rogan Experience #2580: On the Origin of Species by Charles Darwin, Principles of Geology by Charles Lyell, The Theory of the Earth by James Hutton and 1 more."
 type = "post"
 podcaster = "joe-rogan"
 episode_id = "ep_joe-rogan_2026-11-12"
@@ -11,28 +13,13 @@ books = ["on-the-origin-of-species-charles-darwin", "principles-of-geology-charl
 books_display = ["On the Origin of Species by Charles Darwin", "Principles of Geology by Charles Lyell", "The Theory of the Earth by James Hutton", "Why Dinosaurs Matter by Kenneth Lacovara"]
 +++
 
-Kenneth Lacovara, PhD, is a paleontologist, founding dean of the School of Earth & Environment at Rowan University, and director of the Jean & Ric Edelman Fossil Park. He is the author of "Why Dinosaurs Matter."www.simonandschuster.com/authors/Kenneth-Lacovara/2115154173https://www.youtube.com/@thefossilpark
-
-www.kennethlacovara.com
-
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Use code ROGAN at https://BlueChew.com to get 10% OFF + Free Overnight Shipping on your first order.
-
-
-
-Switch today at https://www.Visible.com for just $19/mo for one year on the Visible plan with promo code HOLIDAYHACK. Or get the premium Visible+ Pro plan and save $10 on your first month with code ROGAN. 
-Learn more about your ad choices.
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT9977701761.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

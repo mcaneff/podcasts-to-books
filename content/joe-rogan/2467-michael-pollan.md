@@ -4,29 +4,20 @@ draft = false
 title = '#2467 - Michael Pollan'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2467 – Michael Pollan"
+guest = "Michael Pollan"
+guests = ["Michael Pollan"]
+books_display = ["Frankenstein by Mary Shelley", "How to Change Your Mind by Michael Pollan", "Man's Search for Meaning by Viktor Frankl"]
+description = "Joe Rogan and Michael Pollan mention 3 books on the Joe Rogan Experience #2467: Frankenstein by Mary Shelley, How to Change Your Mind by Michael Pollan and Man's Search for Meaning by Viktor Frankl."
 +++
 
-Michael Pollan is an author and journalist whose books include “The Omnivore’s Dilemma,” “In Defense of Food,” and “How to Change Your Mind." His most recent is “A World Appears: A Journey into Consciousness."www.penguinrandomhouse.com/books/646644/a-world-appears-by-michael-pollanwww.michaelpollan.substack.comwww.michaelpollan.com
+Every book that comes up in this conversation.
 
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Get 30% off + 2 free gifts at https://ARMRA.com/rogan
-
-
-
-This video is sponsored by BetterHelp.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT9240266292.mp3?updated=1773332833" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Frankenstein by Mary Shelley](https://www.amazon.com/s?k=Frankenstein+by+Mary+Shelley&tag=podcaststoboo-20)
-- [How to Change Your Mind by Michael Pollan](https://www.amazon.com/s?k=How+to+Change+Your+Mind+by+Michael+Pollan&tag=podcaststoboo-20)
-- [Man's Search for Meaning by Viktor Frankl](https://www.amazon.com/s?k=Man's+Search+for+Meaning+by+Viktor+Frankl&tag=podcaststoboo-20)
+{{< episode-books >}}

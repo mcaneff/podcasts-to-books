@@ -2,6 +2,8 @@
 date = "2026-12-03T00:00:00"
 draft = false
 title = "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184"
+seo_title = "Books Mentioned on Modern Wisdom – The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184"
+description = "Chris Williamson and Dan Jones mention 7 books on Modern Wisdom: Annihilation by Michel Houellebecq, History of Western Philosophy by Bertrand Russell, Lord of the Flies by William Golding and 4 more."
 type = "post"
 podcaster = "chris-williamson"
 episode_id = "ep_chris-williamson_2026-12-03"
@@ -11,15 +13,13 @@ books = ["annihilation-michel-houellebecq", "history-of-western-philosophy-bertr
 books_display = ["Annihilation by Michel Houellebecq", "History of Western Philosophy by Bertrand Russell", "Lord of the Flies by William Golding", "Parzival by Wolfram von Eschenbach", "Seveneves by Neal Stephenson", "The Anglo-Saxon Chronicle by Various Authors", "The End of History and the Last Man by Francis Fukuyama"]
 +++
 
-Dan Jones is a medieval historian, TV presenter, podcaster, and New York Times bestselling author.
-
-Expect to learn what life was like living in a medieval castle, the truth about the Trojan War and some of the most brutal sieges in history, how to attack a castle, the unheard stories of King Arthur and the validity of his story, how the modern mega-rich are building their own form of doomsday castles, how this time will be remembered in history, and much more…
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB2743055810.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

@@ -4,27 +4,20 @@ draft = false
 title = '#2345 - Roman Yampolskiy'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2345 – Roman Yampolskiy"
+guest = "Roman Yampolskiy"
+guests = ["Roman Yampolskiy"]
+books_display = ["AI: Unexplainable, Unpredictable, Uncontrollable by Roman Yampolskiy", "Human Compatible: AI and the Problem of Control by Stuart Russell", "Superintelligence: Paths, Dangers, Strategies by Nick Bostrom", "The Better Angels of Our Nature by Steven Pinker", "The Singularity Is Near by Ray Kurzweil"]
+description = "Joe Rogan and Roman Yampolskiy mention 5 books on the Joe Rogan Experience #2345: AI: Unexplainable, Unpredictable, Uncontrollable by Roman Yampolskiy, Human Compatible: AI and the Problem of Control by Stuart Russell, Superintelligence: Paths, Dangers, Strategies by Nick Bostrom and 2 more."
 +++
 
-Dr. Roman Yampolskiy is a computer scientist, AI safety researcher, and professor at the University of Louisville. He’s the author of several books, including "Considerations on the AI Endgame," co-authored with Soenke Ziesche, and "AI: Unexplained, Unpredictable, Uncontrollable."http://cecs.louisville.edu/ry/
+Every book that comes up in this conversation.
 
-
-
-Upgrade your wardrobe and save on @TrueClassic at https://trueclassic.com/rogan
-Learn more about your ad choices.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT2892325778.mp3?updated=1751560868" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [AI: Unexplainable, Unpredictable, Uncontrollable by Roman Yampolskiy](https://www.amazon.com/s?k=AI:+Unexplainable,+Unpredictable,+Uncontrollable+by+Roman+Yampolskiy&tag=podcaststoboo-20)
-- [Are You Living in a Computer Simulation? by Nick Bostrom (Essay)](https://www.amazon.com/s?k=Are+You+Living+in+a+Computer+Simulation?+by+Nick+Bostrom+(Essay)&tag=podcaststoboo-20)
-- [Computing Machinery and Intelligence by Alan Turing (Essay)](https://www.amazon.com/s?k=Computing+Machinery+and+Intelligence+by+Alan+Turing+(Essay)&tag=podcaststoboo-20)
-- [Human Compatible: AI and the Problem of Control by Stuart Russell](https://www.amazon.com/s?k=Human+Compatible:+AI+and+the+Problem+of+Control+by+Stuart+Russell&tag=podcaststoboo-20)
-- [Superintelligence: Paths, Dangers, Strategies by Nick Bostrom](https://www.amazon.com/s?k=Superintelligence:+Paths,+Dangers,+Strategies+by+Nick+Bostrom&tag=podcaststoboo-20)
-- [The Better Angels of Our Nature by Steven Pinker](https://www.amazon.com/s?k=The+Better+Angels+of+Our+Nature+by+Steven+Pinker&tag=podcaststoboo-20)
-- [The Bitter Lesson by Richard Sutton (Essay)](https://www.amazon.com/s?k=The+Bitter+Lesson+by+Richard+Sutton+(Essay)&tag=podcaststoboo-20)
-- [The Singularity Is Near by Ray Kurzweil](https://www.amazon.com/s?k=The+Singularity+Is+Near+by+Ray+Kurzweil&tag=podcaststoboo-20)
+{{< episode-books >}}

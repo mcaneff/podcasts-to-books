@@ -4,26 +4,20 @@ draft = false
 title = '#2472 - Jeff Ross'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2472 – Jeff Ross"
+guest = "Jeff Ross"
+guests = ["Jeff Ross"]
+books_display = ["Man's Search for Meaning by Viktor Frankl", "The Almanack of Naval Ravikant by Eric Jorgenson", "The Real Anthony Fauci by Robert F. Kennedy Jr"]
+description = "Joe Rogan and Jeff Ross mention 3 books on the Joe Rogan Experience #2472: Man's Search for Meaning by Viktor Frankl, The Almanack of Naval Ravikant by Eric Jorgenson and The Real Anthony Fauci by Robert F. Kennedy Jr."
 +++
 
-Jeff Ross is a comic, actor, director, and producer. His new special, “Take a Banana for the Ride,” is streaming on Netflix.www.netflix.com/title/81969837www.roastmastergeneral.com
+Every book that comes up in this conversation.
 
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan
-Learn more about your ad choices.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT8163402388.mp3?updated=1774371076" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Man's Search for Meaning by Viktor Frankl](https://www.amazon.com/s?k=Man's+Search+for+Meaning+by+Viktor+Frankl&tag=podcaststoboo-20)
-- [The Almanack of Naval Ravikant by Eric Jorgenson](https://www.amazon.com/s?k=The+Almanack+of+Naval+Ravikant+by+Eric+Jorgenson&tag=podcaststoboo-20)
-- [The Real Anthony Fauci by Robert F. Kennedy Jr](https://www.amazon.com/s?k=The+Real+Anthony+Fauci+by+Robert+F.+Kennedy+Jr&tag=podcaststoboo-20)
+{{< episode-books >}}

@@ -1,6 +1,6 @@
 ---
-title: "Chris Williamson Podcast"
-description: "Books mentioned by Chris and his guests"
+title: "Modern Wisdom with Chris Williamson"
+description: "Every book mentioned on the Modern Wisdom podcast by Chris Williamson and his guests."
 ---
 
 Welcome to the curated archive of all books mentioned by Chris and his guests.

@@ -2,6 +2,8 @@
 date = "2025-03-26T00:00:00"
 draft = false
 title = "#462 – Ezra Klein and Derek Thompson: Politics, Trump, AOC, Elon & DOGE"
+seo_title = "Books Mentioned on Lex Fridman #462 – Ezra Klein and Derek Thompson: Politics, Trump, AOC, Elon & DOGE"
+description = "Lex Fridman, Ezra Klein and Derek Thompson mention 8 books on the Lex Fridman Podcast #462: Why We’re Polarized by Ezra Klein, Hitmakers by Derek Thompson, Abundance by Ezra Klein and Derek Thompson and 5 more."
 type = "post"
 podcaster = "lex-fridman"
 episode_id = "ep_lex-fridman_2025-03-26"
@@ -11,14 +13,13 @@ books = ["why-were-polarized-ezra-klein", "hitmakers-derek-thompson", "abundance
 books_display = ["Why We’re Polarized by Ezra Klein", "Hitmakers by Derek Thompson", "Abundance by Ezra Klein and Derek Thompson", "The Rise and Fall of the Neoliberal Order by Gary Gerstle", "The Simple Plan to Solve All of America’s Problems by Derek Thompson (Essay)", "The Affordability Crisis by Annie Lowrey (Essay)", "The Great Stagnation by Tyler Cowen", "The Housing Theory of Everything by John Myers and Ben Southwood (Essay)"]
 +++
 
-Ezra Klein is one of the most influential voices representing the left-wing of American politics. He is a columnist for the NY Times and host of The Ezra Klein Show. Derek Thompson is a writer at The Atlantic and host of the Plain English podcast. Together they have written a new book titled Abundance that lays out a set of ideas for the future of the Democratic party.<br />
-Thank you for listening ❤ Check out our
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_ezra_klein_and_derek_thompson.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

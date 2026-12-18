@@ -2,6 +2,8 @@
 date = "2026-07-29T00:00:00"
 draft = false
 title = "#2532 - Tim Robbins"
+seo_title = "Books Mentioned on Joe Rogan #2532 – Tim Robbins"
+description = "Joe Rogan and Tim Robbins mention 4 books on the Joe Rogan Experience #2532: Carrie by Stephen King, Salem's Lot by Stephen King, The Nature of Things by Lucretius and 1 more."
 type = "post"
 podcaster = "joe-rogan"
 episode_id = "ep_joe-rogan_2026-07-29"
@@ -11,26 +13,13 @@ books = ["carrie-stephen-king", "salem-s-lot-stephen-king", "the-nature-of-thing
 books_display = ["Carrie by Stephen King", "Salem's Lot by Stephen King", "The Nature of Things by Lucretius", "The Shining by Stephen King"]
 +++
 
-Tim Robbins is an Academy Award-winning actor, director, writer, and producer known for such films as "The Shawshank Redemption," "Mystic River," and "The Hudsucker Proxy." He currently stars in the Apple TV+ series "Silo."www.apple.com/tv-pr/originals/silo/www.timrobbins.net
-
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Open an account in minutes at&nbsp;https://Chime.com/Rogan
-
-
-
-Switch today at&nbsp;https://www.Visible.com&nbsp;for just 25/mo. Or Save $10 on your first month of Visible+ Pro with code ROGAN.&nbsp;
-Learn more about your ad choices.
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT8191324941.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

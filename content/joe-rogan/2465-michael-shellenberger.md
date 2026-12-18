@@ -4,28 +4,20 @@ draft = false
 title = '#2465 - Michael Shellenberger'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2465 – Michael Shellenberger"
+guest = "Michael Shellenberger"
+guests = ["Michael Shellenberger"]
+books_display = ["One Nation Under Blackmail by Whitney Webb", "The Varieties of Religious Experience by William James"]
+description = "Joe Rogan and Michael Shellenberger mention 2 books on the Joe Rogan Experience #2465: One Nation Under Blackmail by Whitney Webb and The Varieties of Religious Experience by William James."
 +++
 
-Michael Shellenberger is an author, journalist, and founder of Civilization Works. He is the CBR Chair of Politics, Censorship, and Free Speech at the University of Austin. His books include “Apocalypse Never" and “San Fransicko."www.public.newswww.shellenberger.org
+Every book that comes up in this conversation.
 
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Visible. Live in the know. https://www.visible.com/catfished
-
-
-
-Now This is Taxes.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT5167173774.mp3?updated=1773184653" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [One Nation Under Blackmail by Whitney Webb](https://www.amazon.com/s?k=One+Nation+Under+Blackmail+by+Whitney+Webb&tag=podcaststoboo-20)
-- [The Varieties of Religious Experience by William James](https://www.amazon.com/s?k=The+Varieties+of+Religious+Experience+by+William+James&tag=podcaststoboo-20)
+{{< episode-books >}}

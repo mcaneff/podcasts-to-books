@@ -10,19 +10,16 @@ tags = [
   'Mindset',
   'Naval Ravikant'
 ]
+podcaster = "chris-williamson"
+seo_title = "Books Mentioned on Modern Wisdom #922 – Naval Ravikant – 44 Harsh Truths About Human Nature"
+guest = ""
+guests = []
+books_display = ["The Marshmallow Test by Walter Mischel", "Bad Therapy by Abigail Shrier", "Weeks by Oliver Burkeman", "Outliers by Malcolm Gladwell", "Zero to One by Peter Thiel", "Skin in the Game by Nassim Nicholas Taleb", "The Art of Loving by Erich Fromm", "Atlas Shrugged by Ayn Rand"]
+description = "Chris Williamson mentions 8 books on Modern Wisdom #922: The Marshmallow Test by Walter Mischel, Bad Therapy by Abigail Shrier, Weeks by Oliver Burkeman and 5 more."
 +++
 
-This post lists the books mentioned in the episode: [#922 – Naval Ravikant – 44 Harsh Truths About Human Nature](https://www.youtube.com/watch?v=KyfUysrNaco).
+Every book that comes up in this conversation.
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [The Marshmallow Test by Walter Mischel](https://www.amazon.com/s?k=The+Marshmallow+Test+by+Walter+Mischel&tag=podcaststoboo-20)
-- [Bad Therapy by Abigail Shrier](https://www.amazon.com/s?k=Bad+Therapy+by+Abigail+Shrier&tag=podcaststoboo-20)
-- [Weeks by Oliver Burkeman](https://www.amazon.com/s?k=Weeks+by+Oliver+Burkeman&tag=podcaststoboo-20)
-- [Outliers by Malcolm Gladwell](https://www.amazon.com/s?k=Outliers+by+Malcolm+Gladwell&tag=podcaststoboo-20)
-- [Zero to One by Peter Thiel](https://www.amazon.com/s?k=Zero+to+One+by+Peter+Thiel&tag=podcaststoboo-20)
-- [Skin in the Game by Nassim Nicholas Taleb](https://www.amazon.com/s?k=Skin+in+the+Game+by+Nassim+Nicholas+Taleb&tag=podcaststoboo-20)
-- [The Art of Loving by Erich Fromm](https://www.amazon.com/s?k=The+Art+of+Loving+by+Erich+Fromm&tag=podcaststoboo-20)
-- [Atlas Shrugged by Ayn Rand](https://www.amazon.com/s?k=Atlas+Shrugged+by+Ayn+Rand&tag=podcaststoboo-20)
-
-This conversation shows how real happiness and true success can go hand in hand, especially when you follow what genuinely excites you. It encourages tuning out everyone else’s demands, focusing on what truly matters, and learning by actually doing rather than endlessly planning. By staying authentic—steering clear of empty status games and social pressure—you’ll likely find both greater fulfillment and better results.
+{{< episode-books >}}

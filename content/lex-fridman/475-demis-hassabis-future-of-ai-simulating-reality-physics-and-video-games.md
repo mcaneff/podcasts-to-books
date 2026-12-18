@@ -4,21 +4,20 @@ draft = false
 title = '#475 – Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games'
 type = "post"
 podcaster = 'lex-fridman'
+seo_title = "Books Mentioned on Lex Fridman #475 – Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games"
+guest = "Demis Hassabis"
+guests = ["Demis Hassabis"]
+books_display = ["Consciousness Explained by Daniel Dennett", "Life Ascending: The Ten Great Inventions of Evolution by Nick Lane", "The Maniac by Benjamín Labatut"]
+description = "Lex Fridman and Demis Hassabis mention 3 books on the Lex Fridman Podcast #475: Consciousness Explained by Daniel Dennett, Life Ascending: The Ten Great Inventions of Evolution by Nick Lane and The Maniac by Benjamín Labatut."
 +++
 
-Demis Hassabis is the CEO of Google DeepMind and Nobel Prize winner for his groundbreaking work in protein structure prediction using AI.<br />
-Thank you for listening ❤ Check out our
+Every book that comes up in this conversation.
 
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_demis_hassabis_2.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Consciousness Explained by Daniel Dennett](https://www.amazon.com/s?k=Consciousness+Explained+by+Daniel+Dennett&tag=podcaststoboo-20)
-- [Ethics by Baruch Spinoza (Essay)](https://www.amazon.com/s?k=Ethics+by+Baruch+Spinoza+(Essay)&tag=podcaststoboo-20)
-- [Life Ascending: The Ten Great Inventions of Evolution by Nick Lane](https://www.amazon.com/s?k=Life+Ascending:+The+Ten+Great+Inventions+of+Evolution+by+Nick+Lane&tag=podcaststoboo-20)
-- [The Maniac by Benjamín Labatut](https://www.amazon.com/s?k=The+Maniac+by+Benjamín+Labatut&tag=podcaststoboo-20)
-- [The Pleasure of Finding Things Out by Richard Feynman (Essay)](https://www.amazon.com/s?k=The+Pleasure+of+Finding+Things+Out+by+Richard+Feynman+(Essay)&tag=podcaststoboo-20)
-- [This Is Water by David Foster Wallace (Essay)](https://www.amazon.com/s?k=This+Is+Water+by+David+Foster+Wallace+(Essay)&tag=podcaststoboo-20)
+{{< episode-books >}}

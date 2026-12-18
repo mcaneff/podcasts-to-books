@@ -4,25 +4,20 @@ draft = false
 title = 'JRE MMA Show #176 with Dustin Poirier'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan – JRE MMA Show #176 with Dustin Poirier"
+guest = "Dustin Poirier"
+guests = ["Dustin Poirier"]
+books_display = ["Man's Search for Meaning by Viktor Frankl", "The Almanack of Naval Ravikant by Eric Jorgenson"]
+description = "Joe Rogan and Dustin Poirier mention 2 books on the Joe Rogan Experience: Man's Search for Meaning by Viktor Frankl and The Almanack of Naval Ravikant by Eric Jorgenson."
 +++
 
-Joe sits down with Dustin Poirier, a mixed martial artist, entrepreneur, and philanthropist.www.ufc.com/athlete/dustin-poirierwww.thegoodfightgroup.comwww.diamondpoirier.com
+Every book that comes up in this conversation.
 
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Uber Eats: Score Gameday deals all tournament long
-Learn more about your ad choices.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT5960797118.mp3?updated=1773765371" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Man's Search for Meaning by Viktor Frankl](https://www.amazon.com/s?k=Man's+Search+for+Meaning+by+Viktor+Frankl&tag=podcaststoboo-20)
-- [The Almanack of Naval Ravikant by Eric Jorgenson](https://www.amazon.com/s?k=The+Almanack+of+Naval+Ravikant+by+Eric+Jorgenson&tag=podcaststoboo-20)
+{{< episode-books >}}

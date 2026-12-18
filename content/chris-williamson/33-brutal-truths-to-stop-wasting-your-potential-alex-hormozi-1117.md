@@ -2,6 +2,8 @@
 date = "2026-06-29T00:00:00"
 draft = false
 title = "33 Brutal Truths To Stop Wasting Your Potential - Alex Hormozi - #1117"
+seo_title = "Books Mentioned on Modern Wisdom – 33 Brutal Truths To Stop Wasting Your Potential - Alex Hormozi - #1117"
+description = "Chris Williamson and Alex Hormozi mention 4 books on Modern Wisdom: Alchemy by Rory Sutherland, Die With Zero by Bill Perkins, From Strength to Strength by Arthur Brooks and 1 more."
 type = "post"
 podcaster = "chris-williamson"
 episode_id = "ep_chris-williamson_2026-06-29"
@@ -11,17 +13,13 @@ books = ["alchemy-rory-sutherland", "die-with-zero-bill-perkins", "from-strength
 books_display = ["Alchemy by Rory Sutherland", "Die With Zero by Bill Perkins", "From Strength to Strength by Arthur Brooks", "The Splendid and the Vile by Erik Larson"]
 +++
 
-Alex Hormozi is a founder, investor and an author.
-
-Alex’s X Account has been one of my favourite sources of insights over the last few years. Today we get to go through some of his best lessons about life, human behaviour, psychology, business and resilience again. And as always this is so, so good.
-
-Expect to learn how to stop doing the wrong “hard things”, the 3-step process for winning, how to break decision paralysis, why you shouldn’t listen to the opinions of ordinary people, the not cool way to get rich, how to reverse engineer success, Alex’s message to his son, how to keep working after the excitement dies, the 3 behaviours of respected leaders and much much more…
+Every book that comes up in this conversation, with what was said about it and a link to play the episode from that moment.
 
 <audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB5764877542.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
 {{< episode-books >}}

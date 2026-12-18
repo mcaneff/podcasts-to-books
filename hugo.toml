@@ -32,7 +32,7 @@ enableRobotsTXT = true
   weight = -1
 
 [[menu.main]]
-  name = "Chris Williamson"
+  name = "Modern Wisdom"
   url = "/chris-williamson/"
   weight = 1
 
@@ -47,7 +47,7 @@ enableRobotsTXT = true
   weight = 3
 
   [[menu.main]]
-  name = "Curt Jaimungal"
+  name = "Theories of Everything"
   url = "/curt-jaimungal/"
   weight = 4
 

@@ -4,30 +4,20 @@ draft = false
 title = '#2469 - Brigham Buhler'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2469 – Brigham Buhler"
+guest = "Brigham Buhler"
+guests = ["Brigham Buhler"]
+books_display = ["Man's Search for Meaning by Viktor Frankl"]
+description = "Joe Rogan and Brigham Buhler mention 1 book on the Joe Rogan Experience #2469: Man's Search for Meaning by Viktor Frankl."
 +++
 
-Brigham Buhler is the founder and CEO of Ways2Well, a functional and regenerative care clinic, and owner of ReviveRx Pharmacy.www.ways2well.comwww.reviverx.com
+Every book that comes up in this conversation.
 
-
-
-Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.
-
-
-
-Get a free welcome kit with your first subscription of AG1 at https://drinkag1.com/joerogan
-
-
-
-Athletic Brewing Co. Non-alcoholic Beer. Fit For All Times. Athletic Brewing Company LLC. Milford, CT and San Diego, CA. Near Beer <0.5% alc/vol.
-
-
-Learn more about your ad choices.
-
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT6380258189.mp3?updated=1773855347" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Man's Search for Meaning by Viktor Frankl](https://www.amazon.com/s?k=Man's+Search+for+Meaning+by+Viktor+Frankl&tag=podcaststoboo-20)
+{{< episode-books >}}

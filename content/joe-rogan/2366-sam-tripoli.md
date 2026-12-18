@@ -4,34 +4,20 @@ draft = false
 title = '#2366 - Sam Tripoli'
 type = "post"
 podcaster = 'joe-rogan'
+seo_title = "Books Mentioned on Joe Rogan #2366 – Sam Tripoli"
+guest = "Sam Tripoli"
+guests = ["Sam Tripoli"]
+books_display = ["COVID-19: The Great Reset by Klaus Schwab and Thierry Malleret", "Crossfire: The Plot That Killed Kennedy by Jim Marrs", "Irreversible Damage by Abigail Shrier", "Legacy of Ashes: The History of the CIA by Tim Weiner", "Man’s Search for Meaning by Viktor Frankl", "The Capitalist Conspiracy by G. Edward Griffin", "The Coddling of the American Mind by Greg Lukianoff and Jonathan Haidt", "The Communist Manifesto by Karl Marx", "The Fourth Industrial Revolution by Klaus Schwab", "The Great Reset by Klaus Schwab", "The Hero with a Thousand Faces by Joseph Campbell", "The Meritocracy Trap by Daniel Markovits", "The Real Anthony Fauci by Robert F. Kennedy Jr", "UFOs and the National Security State by Richard Dolan"]
+description = "Joe Rogan and Sam Tripoli mention 14 books on the Joe Rogan Experience #2366: COVID-19: The Great Reset by Klaus Schwab and Thierry Malleret, Crossfire: The Plot That Killed Kennedy by Jim Marrs, Irreversible Damage by Abigail Shrier and 11 more."
 +++
 
-Sam Tripoli is comic, writer, host of the "Tin Foil Hat with Sam Tripoli"  podcast, and co-host of several others, including "Cash Daddies," "Conspiracy Social Club," "Punch Drunk Sports," "Union of the Unwanted" and "Broken Simulation." Check out his new specials, "Black Crack Robots" and "Potty Mouth" at https://samtripoli.com/category/specials/.www.samtripoli.com
-Learn more about your ad choices.
+Every book that comes up in this conversation.
 
-<audio controls style="width: 100%; max-width: 800px;">
+<audio id="episode-audio" controls preload="none" style="width: 100%; max-width: 800px;">
   <source src="https://traffic.megaphone.fm/GLT7435623564.mp3?updated=1755267718" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
 
-## Mentioned Books
+## Books mentioned in this episode
 
-- [Agenda 21 by United Nations (Essay)](https://www.amazon.com/s?k=Agenda+21+by+United+Nations+(Essay)&tag=podcaststoboo-20)
-- [COVID-19: The Great Reset by Klaus Schwab and Thierry Malleret](https://www.amazon.com/s?k=COVID-19:+The+Great+Reset+by+Klaus+Schwab+and+Thierry+Malleret&tag=podcaststoboo-20)
-- [Crossfire: The Plot That Killed Kennedy by Jim Marrs](https://www.amazon.com/s?k=Crossfire:+The+Plot+That+Killed+Kennedy+by+Jim+Marrs&tag=podcaststoboo-20)
-- [Irreversible Damage by Abigail Shrier](https://www.amazon.com/s?k=Irreversible+Damage+by+Abigail+Shrier&tag=podcaststoboo-20)
-- [Legacy of Ashes: The History of the CIA by Tim Weiner](https://www.amazon.com/s?k=Legacy+of+Ashes:+The+History+of+the+CIA+by+Tim+Weiner&tag=podcaststoboo-20)
-- [Man’s Search for Meaning by Viktor Frankl](https://www.amazon.com/s?k=Man’s+Search+for+Meaning+by+Viktor+Frankl&tag=podcaststoboo-20)
-- [The 15-Minute City by Carlos Moreno (Essay)](https://www.amazon.com/s?k=The+15-Minute+City+by+Carlos+Moreno+(Essay)&tag=podcaststoboo-20)
-- [The Capitalist Conspiracy by G. Edward Griffin](https://www.amazon.com/s?k=The+Capitalist+Conspiracy+by+G.+Edward+Griffin&tag=podcaststoboo-20)
-- [The Coddling of the American Mind by Greg Lukianoff and Jonathan Haidt](https://www.amazon.com/s?k=The+Coddling+of+the+American+Mind+by+Greg+Lukianoff+and+Jonathan+Haidt&tag=podcaststoboo-20)
-- [The Communist Manifesto by Karl Marx](https://www.amazon.com/s?k=The+Communist+Manifesto+by+Karl+Marx&tag=podcaststoboo-20)
-- [The Fog of War by Errol Morris (Essay)](https://www.amazon.com/s?k=The+Fog+of+War+by+Errol+Morris+(Essay)&tag=podcaststoboo-20)
-- [The Fourth Industrial Revolution by Klaus Schwab](https://www.amazon.com/s?k=The+Fourth+Industrial+Revolution+by+Klaus+Schwab&tag=podcaststoboo-20)
-- [The Great Reset by Klaus Schwab](https://www.amazon.com/s?k=The+Great+Reset+by+Klaus+Schwab&tag=podcaststoboo-20)
-- [The Hero with a Thousand Faces by Joseph Campbell](https://www.amazon.com/s?k=The+Hero+with+a+Thousand+Faces+by+Joseph+Campbell&tag=podcaststoboo-20)
-- [The Meritocracy Trap by Daniel Markovits](https://www.amazon.com/s?k=The+Meritocracy+Trap+by+Daniel+Markovits&tag=podcaststoboo-20)
-- [The Prison Notebooks by Antonio Gramsci (Essay)](https://www.amazon.com/s?k=The+Prison+Notebooks+by+Antonio+Gramsci+(Essay)&tag=podcaststoboo-20)
-- [The Real Anthony Fauci by Robert F. Kennedy Jr](https://www.amazon.com/s?k=The+Real+Anthony+Fauci+by+Robert+F.+Kennedy+Jr&tag=podcaststoboo-20)
-- [The War on Merit: How a Movement Ended Meritocracy by Various Authors](https://www.amazon.com/s?k=The+War+on+Merit:+How+a+Movement+Ended+Meritocracy+by+Various+Authors&tag=podcaststoboo-20)
-- [UFOs and the National Security State by Richard Dolan](https://www.amazon.com/s?k=UFOs+and+the+National+Security+State+by+Richard+Dolan&tag=podcaststoboo-20)
+{{< episode-books >}}
