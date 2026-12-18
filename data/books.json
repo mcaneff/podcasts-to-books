@@ -25510,5 +25510,75 @@
     "quote": "That there is a scenario that's unfolding. I wrote a book called Birthright and I unpack this idea. It's theological. I unpack this theological idea that sort of crescendos in what I call the revealing of the alien presence."
    }
   ]
+ },
+ "treacherous-alliance-trita-parsi": {
+  "slug": "treacherous-alliance-trita-parsi",
+  "title": "Treacherous Alliance",
+  "author": "Trita Parsi",
+  "is_essay": false,
+  "full_entry": "Treacherous Alliance by Trita Parsi",
+  "year": 2007,
+  "cover_id": 1162284,
+  "cover_url": "https://covers.openlibrary.org/b/id/1162284-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/1162284-L.jpg",
+  "isbn10": "0300120575",
+  "isbn13": "9780300120578",
+  "open_library_url": "https://openlibrary.org/works/OL9165722W",
+  "amazon_url": "https://www.amazon.com/dp/0300120575?tag=podcaststoboo-20",
+  "description": "“A penetrating, provocative, and very timely study that deciphers how U.S. policy in the Middle East has been manipulated both by Iran and by Israel even as relations between these two oscillated between secret collusion and overt collision.”— The Honorable Zbigniew Brzezinski, former US National Security Advisor to President Jimmy Carter",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-17",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-17",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2598 - Dave Smith",
+    "guest": "Dave Smith",
+    "date": "2026-12-17",
+    "post_path": "joe-rogan/2598-dave-smith",
+    "t": 6876.72,
+    "t_label": "1:54:36",
+    "quote": "If you ever treat a parcy, you got to get him on the show sometime, Joe. He wrote the book Tretcherous Alliance. Unbelievable book, dude."
+   }
+  ]
+ },
+ "white-fragility-robin-diangelo": {
+  "slug": "white-fragility-robin-diangelo",
+  "title": "White Fragility",
+  "author": "Robin DiAngelo",
+  "is_essay": false,
+  "full_entry": "White Fragility by Robin DiAngelo",
+  "year": 2018,
+  "cover_id": 8467410,
+  "cover_url": "https://covers.openlibrary.org/b/id/8467410-M.jpg",
+  "cover_url_large": "https://covers.openlibrary.org/b/id/8467410-L.jpg",
+  "isbn10": "0807047422",
+  "isbn13": "9780807047422",
+  "open_library_url": "https://openlibrary.org/works/OL19354079W",
+  "amazon_url": "https://www.amazon.com/dp/0807047422?tag=podcaststoboo-20",
+  "description": "White people in North America live in a social environment that protects and insulates them from race-based stress. This insulated environment of racial protection builds white expectations for racial comfort while at the same time lowering the ability to tolerate racial stress. Although white racial insulation is somewhat mediated by social class (with poor and working class urban whites being generally less racially insulated than suburban or rural whites), the larger social environment insulates and protects whites as a group through institutions, cultural representations, media, school textbooks, movies, advertising, and dominant discourses. Racial stress results from an interruption to what is racially familiar. In turn, whites are often at a loss for how to respond in constructive ways., as we have not had to build the cognitive or affective skills or develop the stamina that that would allow for constructive engagement across racial divides. leading to what I refer to as White Fragility. White Fragility is a state in which even a minimum amount of racial stress becomes intolerable, triggering a range of defensive moves. These moves include the outward display of emotions such as anger, fear, and guilt, and behaviors such as argumentation, silence, and leaving the stress-inducing situation. These behaviors, in turn, function to reinstate white racial equilibrium. This book explicates the dynamics of White Fragility and how we might build our capacity in the on-going…",
+  "mention_count": 1,
+  "podcasters": [
+   "joe-rogan"
+  ],
+  "latest_mention": "2026-12-17",
+  "mentions": [
+   {
+    "episode_id": "ep_joe-rogan_2026-12-17",
+    "podcaster": "joe-rogan",
+    "podcaster_name": "Joe Rogan Experience",
+    "episode_title": "#2598 - Dave Smith",
+    "guest": "Dave Smith",
+    "date": "2026-12-17",
+    "post_path": "joe-rogan/2598-dave-smith",
+    "t": 497.0,
+    "t_label": "8:17",
+    "quote": "There's been on college campuses over the last 15 years. I mean, there's always been some but over the last 15 years it's just become completely mainstream on college campuses to like openly explicitly demonize this one group. Like very not implicitly explicitly to demonize this group to white right books like white…"
+   }
+  ]
  }
 }
