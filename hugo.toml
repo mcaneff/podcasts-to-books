@@ -32,6 +32,11 @@ enableRobotsTXT = true
   weight = -1
 
 [[menu.main]]
+  name = "Network"
+  url = "/network/"
+  weight = 0
+
+[[menu.main]]
   name = "Modern Wisdom"
   url = "/chris-williamson/"
   weight = 1

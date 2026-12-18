@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "recent_days": 90,
  "top_alltime": [
   "man-s-search-for-meaning-viktor-frankl",
@@ -70,9 +70,9 @@
     "man-s-search-for-meaning-viktor-frankl",
     "fingerprints-of-the-gods-graham-hancock",
     "the-almanack-of-naval-ravikant-eric-jorgenson",
+    "the-book-of-enoch-enoch",
     "can-t-hurt-me-david-goggins",
     "chaos-tom-o-neill",
-    "the-book-of-enoch-enoch",
     "the-sacred-mushroom-and-the-cross-john-marco-allegro",
     "cobalt-red-siddharth-kara",
     "one-flew-over-the-cuckoo-s-nest-ken-kesey",
@@ -100,7 +100,7 @@
   }
  },
  "counts": {
-  "books": 643,
+  "books": 638,
   "episodes": 265,
   "mentions": 896
  }

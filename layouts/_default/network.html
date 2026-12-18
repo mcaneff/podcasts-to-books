@@ -1,0 +1,66 @@
+{{- define "main" }}
+{{- /* The mentions network. Data: data/graph.json, written daily by the backend (scripts/build_graph.py). */ -}}
+{{- $g := site.Data.graph }}
+<article class="network-page">
+  <header class="page-header">
+    <h1>{{ .Params.seo_title | default .Title }}</h1>
+    <div class="post-description">{{ .Description }}</div>
+  </header>
+  {{- if $g }}
+  {{- $json := resources.FromString "network/graph.json" (jsonify $g) | fingerprint }}
+  {{- $guests := dict }}
+  {{- range $term, $pages := site.Taxonomies.guests }}{{ $guests = merge $guests (dict $pages.Page.Title $pages.Page.RelPermalink) }}{{ end }}
+  <p class="network-stats muted">{{ $g.stats.books }} books · {{ $g.stats.people }} guests · {{ $g.stats.links }} connections · updated {{ $g.stats.latest }}</p>
+
+  <div class="network-controls">
+    <input id="nw-search" type="search" placeholder="Search a book or a guest" list="nw-names" autocomplete="off" aria-label="Search a book or a guest">
+    <datalist id="nw-names"></datalist>
+    <select id="nw-show" aria-label="Show">
+      <option value="">All shows</option>
+      {{- range $slug, $name := $g.shows }}<option value="{{ $slug }}">{{ $name }}</option>{{ end }}
+    </select>
+    <button id="nw-reset" type="button">Reset view</button>
+  </div>
+
+  <div class="network-wrap">
+    <div class="network-stage" id="nw-stage">
+      <canvas id="nw-canvas" role="img" aria-label="Network of books and the podcast guests who mentioned them. The list below has the same information."></canvas>
+      <div class="nw-tip" id="nw-tip" hidden></div>
+      <div class="nw-zoom">
+        <button id="nw-in" type="button" aria-label="Zoom in">+</button>
+        <button id="nw-out" type="button" aria-label="Zoom out">−</button>
+      </div>
+      <div class="nw-legend">
+        <span><i class="dot book"></i>Book</span>
+        <span><i class="dot person"></i>Guest</span>
+        <span><i class="dot bridge"></i>Guest who shares a book with another guest</span>
+        <span><i class="dash"></i>Guest wrote this book</span>
+      </div>
+    </div>
+    <aside class="network-panel" id="nw-panel" aria-live="polite"></aside>
+  </div>
+
+  {{- /* The same information as plain links: for search engines, phones and anyone without JavaScript. */}}
+  {{- $label := dict }}
+  {{- range $g.nodes }}{{ $label = merge $label (dict .id .label) }}{{ end }}
+  <section class="network-list post-content">
+    <h2 id="connecting-books">Books that connect the most guests</h2>
+    <ol>
+      {{- range first 40 (sort (where $g.nodes "type" "book") "people" "desc") }}
+      {{- $id := .id }}
+      <li><a href="{{ printf "books/%s/" .slug | relURL }}">{{ .label }}</a> <span class="muted">by {{ .author }}</span>
+        <span class="network-list-people">· with
+        {{- range $i, $e := where (where $g.edges "t" $id) "kind" "mentioned" }}{{ if $i }},{{ end }} {{ $name := index $label $e.s }}{{ with index $guests $name }}<a href="{{ . }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}{{ end }}</span>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  <script>window.NETWORK = {graph: {{ $json.RelPermalink }}, base: {{ "" | relURL }}, guests: {{ $guests }}};</script>
+  {{- $js := resources.Get "js/network.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{- else }}
+  <p>The network is being built. Check back after the next update.</p>
+  {{- end }}
+</article>
+{{- end }}

@@ -3,12 +3,12 @@ date = "2026-10-26T00:00:00"
 draft = false
 title = "Crypto Scams, Dopamine Websites, Tasteful Slop & Vape Shop Energy - Rabbit Hole #6 - #1168"
 seo_title = "Books Mentioned on Modern Wisdom – Crypto Scams, Dopamine Websites, Tasteful Slop & Vape Shop Energy - Rabbit Hole #6 - #1168"
-description = "Chris Williamson, Crypto Scams, Dopamine Websites, Tasteful Slop and Vape Shop Energy mention 2 books on Modern Wisdom: Politics and the English Language by George Orwell and Zero to One by Peter Thiel."
+description = "Chris Williamson mentions 2 books on Modern Wisdom: Politics and the English Language by George Orwell and Zero to One by Peter Thiel."
 type = "post"
 podcaster = "chris-williamson"
 episode_id = "ep_chris-williamson_2026-10-26"
-guest = "Crypto Scams, Dopamine Websites, Tasteful Slop & Vape Shop Energy"
-guests = ["Crypto Scams", "Dopamine Websites", "Tasteful Slop", "Vape Shop Energy"]
+guest = ""
+guests = []
 books = ["politics-and-the-english-language-george-orwell", "zero-to-one-peter-thiel"]
 books_display = ["Politics and the English Language by George Orwell (Essay)", "Zero to One by Peter Thiel"]
 +++
